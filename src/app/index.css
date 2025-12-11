@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+    display: none; /* Для Chrome, Safari и Opera */
+}
+
+body {
+    .operation-attribute {
+        &[draggable="true"] {
+            &:active {
+                opacity: 0.8;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            }
+        }
+    }
+    height: 100vh;
+}
+
+/* Костыль для фикса бага ломоного сберовского шрифта */
+/* p{
+    margin-bottom: -5px;
+} */
+

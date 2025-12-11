@@ -1,0 +1,93 @@
+@import "../../../../../shared/style/unification.scss";
+
+.base-node__attr{
+    display: flex;
+    flex-direction: row;
+    margin-block: 5px;
+    justify-content: space-between;
+    position: relative;
+    overflow: visible;
+}
+
+.base-node__select-field-dropdown-list{
+    width: 500px;
+}
+
+.base-node__attr_erd_light{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin-block: -5px;
+    margin-inline: -5px;
+    background-color: #198bfe89;
+}
+
+.base-node__erd-light-container{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-inline: 3px;
+    margin-left: 3px;
+}
+
+.base-node__erd-light-container--active{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-color: $primary-highlight-color;
+    border-radius: 8px;
+    padding-inline: 3px;
+    margin-left: 3px;
+}
+
+.base-node__attr-left{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    justify-content: left;
+    align-items: center;
+}
+
+.base-node__attr-right{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+
+.base-node__chat-icon{
+    cursor: pointer;
+}
+
+.base-node__trash-icon{
+    cursor: pointer;
+}
+
+.base-node__comment{
+    position: absolute;
+    left: 450px;
+}
+
+.base-node__input-name{
+    all: unset;
+    cursor: auto;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $text-color;
+    // align-items: center;
+    // text-align: center;
+    display: flex;
+}
+
+.base-node__name{
+    all: unset;
+    cursor: grab;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $text-color;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}

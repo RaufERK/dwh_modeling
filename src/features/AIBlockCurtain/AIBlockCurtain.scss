@@ -1,0 +1,194 @@
+@import "../../shared/style/unification.scss";
+
+.ai-block-curtain {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.ai-block-curtain__status-container{
+    background-color: white;
+    border-radius: 4px;
+    height: min-content;
+    margin-top: 10px;
+}
+
+.ai-block-curtain__status {
+  margin-inline: 10px;
+  margin-block: 3px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'SB Sans Display';
+  color: #fff;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+  background: linear-gradient(
+    90deg,
+    #dddddd,
+    #737373,
+    #dddddd
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 3s linear infinite;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0%;
+  }
+  100% {
+    background-position: -100% 0%;
+  }
+}
+
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.star {
+  position: absolute;
+  background-color: #fff;
+  border-radius: 50%;
+  animation: float linear infinite;
+}
+
+.star::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-100vh) rotate(360deg);
+  }
+}
+
+.trail-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.trail-element {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50% 50% 20% 20%;
+  transform-origin: center;
+  
+  /* Желто-оранжевый градиент как огонь */
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 100, 0.9) 0%,
+    rgba(255, 200, 50, 0.7) 30%,
+    rgba(255, 150, 0, 0.5) 60%,
+    rgba(255, 100, 0, 0.3) 80%,
+    rgba(255, 50, 0, 0) 100%
+  );
+  
+  /* Форма пламени */
+  clip-path: polygon(
+    50% 0%,
+    80% 20%,
+    100% 50%,
+    80% 80%,
+    50% 100%,
+    20% 80%,
+    0% 50%,
+    20% 20%
+  );
+  
+  /* Свечение */
+  box-shadow: 
+    0 0 20px rgba(255, 200, 0, 0.6),
+    0 0 40px rgba(255, 150, 0, 0.4),
+    inset 0 0 20px rgba(255, 255, 150, 0.3);
+  
+  filter: blur(1px);
+}
+
+/* Анимация исчезновения следа */
+@keyframes trailFadeOut {
+  0% {
+    opacity: 0.8;
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rotation, 0deg));
+  }
+  50% {
+    opacity: 0.4;
+    transform: translate(-50%, -50%) scale(0.8) rotate(var(--rotation, 0deg));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5) rotate(var(--rotation, 0deg));
+  }
+}
+
+.spaceship {
+  position: absolute;
+  width: 60px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  pointer-events: none;
+  filter: drop-shadow(0 0 15px rgba(255, 165, 0, 0.8));
+  transition: transform 0.2s ease-out;
+}
+
+.spaceship-svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.1s ease-out;
+}
+
+/* Свечение вокруг корабля в оранжевых тонах */
+.spaceship::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(
+    circle, 
+    rgba(255, 200, 0, 0.4) 0%, 
+    rgba(255, 100, 0, 0.2) 50%,
+    rgba(255, 50, 0, 0) 80%
+  );
+  border-radius: 50%;
+  z-index: -1;
+  animation: glowPulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+  0% {
+    opacity: 0.3;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0.6;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+}

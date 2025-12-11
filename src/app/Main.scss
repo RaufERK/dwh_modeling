@@ -1,0 +1,54 @@
+@import "../shared/style/unification.scss";
+
+.main{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    background-color: $background-color;
+}
+
+.main__container{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    position: relative;
+    // margin-block: 15px;
+    // margin-right: 15px;
+    background-color: $block-color;
+    // --triplex-next-SegmentedControlSegment-General_2_Background_Default-1-2-0
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    bottom: 15px;
+    left: 46px;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.main__flow-container{
+    display:flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

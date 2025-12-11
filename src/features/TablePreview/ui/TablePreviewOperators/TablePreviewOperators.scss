@@ -1,0 +1,171 @@
+@import "../../../../shared/style/unification.scss";
+
+.table-preview-operators{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.table-preview-operators__window{
+    border-right: 1px solid $border-color;
+    padding: 15px;
+    position: relative;
+    width: min-content;
+    min-width: 320px;
+    transition: min-width 0.3s ease;
+    overflow-y: auto;
+    height: 100%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.table-preview-operators__window.close{
+    min-width: 20px;
+    padding: 15px 5px;
+}
+
+.table-preview-operators__title{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;
+    text-wrap: nowrap;
+    margin-right: 30px;
+    margin-bottom: 8px;
+}
+
+.table-preview-operators__attr-list{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.table-preview-operators__arrow{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.table-preview-operators__container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 100%;
+    overflow-y: auto;
+    overflow: visible;
+}
+
+.table-preview-operators__data-container{
+    flex: 1;
+    height: 100%;
+    min-width: 0; // Важно для правильного поведения flexbox
+    overflow: hidden;
+    position: relative;
+}
+
+// Стили для TableData внутри контейнера
+.table-preview-operators__data-container .table-data {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+// Гарантируем, что таблица не выходит за пределы
+.table-preview-operators__data-container .table-data table {
+    max-width: 100%;
+    table-layout: fixed;
+}
+
+.table-preview-operators__data-container .table-data th,
+.table-preview-operators__data-container .table-data td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 100px;
+}
+
+.table-preview-operators__arrow--close{
+    transform: rotate(180deg);
+    cursor: pointer;
+}
+
+.table-preview-operators__selected-attributes{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.table-preview-operators__section {
+    flex-shrink: 0;
+    position: relative;
+    overflow: visible;
+}
+
+.table-preview-operators {
+    &__drop-place {
+        font-family: 'SB Sans Display';
+        font-size: 14px;
+        color: $text-hint-color;
+        user-select: none;
+        height: min-content;
+        padding-block: 15px;
+        border-radius: 6px;
+        border: 1px dashed $border-color;
+        width: 100%;
+        text-align: center;
+        
+        &--active {
+            border-color: $brand-color;
+            background-color: $hover-color;
+        }
+    }
+    
+    &__attributes-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+    
+    &__attribute-item {
+        background-color: #f0f0f0;
+        padding: 4px 8px;
+        border-radius: 4px;
+        cursor: pointer;
+        
+        &:hover {
+            background-color: #d9d9d9;
+        }
+    }
+}
+
+// Медиа-запросы для адаптивности
+@media (max-width: 1200px) {
+    .table-preview-operators__window {
+        min-width: 280px;
+    }
+    
+    .table-preview-operators__window.close {
+        min-width: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

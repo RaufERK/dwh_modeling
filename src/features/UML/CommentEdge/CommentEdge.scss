@@ -1,0 +1,30 @@
+.comment-edge {
+  stroke-width: 2;
+  stroke-dasharray: none;
+}
+
+.comment-edge:hover {
+  stroke-width: 3;
+  stroke: #1890ff;
+}
+
+.edge-label {
+  transition: all 0.2s ease;
+}
+
+.edge-label:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+/* Стили для разных уровней смещения */
+.comment-edge[data-offset="0"] {
+  stroke: #666;
+}
+
+.comment-edge[data-offset^="-"] {
+  stroke: #ff6b6b;
+}
+
+.comment-edge[data-offset^="+"] {
+  stroke: #4ecdc4;
+}

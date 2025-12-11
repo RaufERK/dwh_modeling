@@ -1,0 +1,681 @@
+/* ====================================================== */
+/* ==                                                  == */
+/* ==                   LIGHT SCHEMA                   == */
+/* ==                                                  == */
+/* ================== MAIN COLOR SCHEMA ================= */
+
+// $primary-main-color-light: var(--triplex-next-ColorBrand-50-1-1-1);
+// $border-color: var(--triplex-next-ColorNeutral-50-1-1-1);
+// $text-hint-color: var(--triplex-next-ColorNeutral-20-1-1-1);
+// $form-field-color: var(--triplex-next-FormField-Background_Default-1-1-1);
+// $block-color: var(--triplex-next-FormField-Background_Default-1-1-1);
+
+
+$block-color: #fff;
+$primary-main-color-light: var(--triplex-next-ColorBrand-50-1-5-0);
+$primary-hovered-color-light: #75BAFE;
+$primary-activated-color-light: #1358BF;
+$error-color-light: #DB1237;
+$warning-color-light: #FFB13B;
+$success-color-light: #21BA72;
+
+$primary-highlight-color: rgb(56, 186, 158, 0.2);
+
+$black-color-light: #000000;
+
+$gray-color-light-2: #CED1D5;
+$gray-color-light-3: #f5f5f5;
+$gray-color-light-4: #E0E0E0;
+$gray-color-light-5: #BCBCBC;
+
+/* ====================================================== */
+/* ===================== FONT COLORS ==================== */
+/* ====================================================== */
+// $text-color: #000;
+$semi-font-color-light: rgba(0, 0, 0, 0.5);
+$light-font-color-light: #fff;
+$main-font-color-gray: #696E72;
+
+
+// $primary-main-color-light: var(--triplex-next-ColorBrand-50-1-1-1);
+$brand-color: var(--triplex-next-Typography-Brand_Color-1-5-0);
+$border-color: var(--triplex-next-SegmentedControlSegment-Secondary_2_Color_Selected_Disabled-1-5-0);
+$text-hint-color: var(--triplex-next-Typography-Secondary_Color-1-5-0);
+$text-color: var(--triplex-next-Typography-Primary_Color-1-5-0);
+$form-field-color: var(--triplex-next-FormField-Background_Default-1-5-0);
+$block-color: var(--triplex-next-Card-Static_General_Background-1-5-0);
+$background-color: var(--triplex-next-DropdownMobileList-Active_Background-1-5-0);
+$background-2-color: var(--triplex-next-Skeleton-BackgroundColor_Light_Start-1-5-0);
+$background-canvas-color: var(--triplex-next-UploadZone-Background_Default-1-5-0);
+$base-icon-color: var(--triplex-next-Typography-Primary_Color-1-1-1);
+$color-secondary: var(--triplex-next-Typography-Secondary_Color-1-5-0);
+$base-icon-color: var(--triplex-next-Typography-Primary_Color-1-1-1);
+$svg-color: var(--triplex-next-Typography-Complementary_Color-1-5-0);
+$hover-color: var(--triplex-next-SegmentedControlSegment-General_2_Background_Hover-1-5-0);
+
+
+
+.base_icon{
+    cursor: pointer;
+}
+
+.base_icon svg path{
+    fill: var(--triplex-next-Typography-Complementary_Color-1-5-0);
+}
+
+.base_stroke_icon svg rect{
+    stroke: var(--triplex-next-Typography-Complementary_Color-1-5-0);
+}
+
+.base_stroke_icon svg path{
+    stroke: var(--triplex-next-Typography-Complementary_Color-1-5-0);
+}
+
+.base_logo_icon svg g path{
+    fill: var(--triplex-next-Typography-Complementary_Color-1-5-0);
+}
+
+
+
+// GPT_Gen_from_js_lib
+
+// Typography
+$font-family-display: 'SBSansDisplay';
+$font-family-display-semibold: 'SBSansDisplaySemibold';
+$font-family-display-medium: 'SBSansDisplayMedium';
+$font-family-display-bold: 'SBSansDisplayBold';
+$font-family-text: 'SBSansText';
+$font-family-text-semibold: 'SBSansTextSemibold';
+
+// Font Sizes
+$font-size-h1: 28px;
+$font-size-h2: 24px;
+$font-size-h3: 20px;
+$font-size-b1: 18px;
+$font-size-b2: 16px;
+$font-size-b3: 14px;
+$font-size-b4: 12px;
+$font-size-c1: 10px;
+$font-size-c2: 8px;
+$font-size-d1: 32px;
+
+// Line Heights
+$line-height-h1: 36px;
+$line-height-h2: 32px;
+$line-height-h3: 28px;
+$line-height-b1: 24px;
+$line-height-b2: 20px;
+$line-height-b3: 20px;
+$line-height-b4: 16px;
+$line-height-c1: 12px;
+$line-height-c2: 10px;
+$line-height-d1: 40px;
+
+// Colors - Primary
+$color-primary: var(--triplex-next-Typography-Primary_Color-1-5-0);
+$color-complementary: var(--triplex-next-Typography-Complementary_Color-1-5-0);
+$color-secondary: var(--triplex-next-Typography-Secondary_Color-1-5-0);
+$color-tertiary: var(--triplex-next-Typography-Tertiary_Color-1-5-0);
+$color-disabled: var(--triplex-next-Typography-Disabled_Color-1-5-0);
+$color-brand: var(--triplex-next-Typography-Brand_Color-1-5-0);
+$color-info: var(--triplex-next-Typography-Info_Color-1-5-0);
+$color-success: var(--triplex-next-Typography-Success_Color-1-5-0);
+$color-error: var(--triplex-next-Typography-Error_Color-1-5-0);
+$color-warning: var(--triplex-next-Typography-Warning_Color-1-5-0);
+$color-system: var(--triplex-next-Typography-System_Color-1-5-0);
+
+// Form Field
+$form-field-background-default: var(--triplex-next-FormField-Background_Default-1-5-0);
+$form-field-background-hover: var(--triplex-next-FormField-Background_Hover-1-5-0);
+$form-field-background-disabled: var(--triplex-next-FormField-Background_Disabled-1-5-0);
+$form-field-background-active: var(--triplex-next-FormField-Background_Active-1-5-0);
+$form-field-background-error: var(--triplex-next-FormField-Background_Error-1-5-0);
+$form-field-background-warning: var(--triplex-next-FormField-Background_Warning-1-5-0);
+
+$form-field-input-color-default: var(--triplex-next-FormField-Input_Color_Default-1-5-0);
+$form-field-input-color-disabled: var(--triplex-next-FormField-Input_Color_Disabled-1-5-0);
+$form-field-placeholder-color: var(--triplex-next-FormField-Placeholder_Color-1-5-0);
+
+$form-field-label-color-default: var(--triplex-next-FormField-Label_Color_Default-1-5-0);
+$form-field-label-color-disabled: var(--triplex-next-FormField-Label_Color_Disabled-1-5-0);
+
+// Button Colors
+$button-general-background-default: var(--triplex-next-Button-General_Background_Default-1-5-0);
+$button-general-background-hover: var(--triplex-next-Button-General_Background_Hover-1-5-0);
+$button-general-background-active: var(--triplex-next-Button-General_Background_Active-1-5-0);
+$button-general-background-disabled: var(--triplex-next-Button-General_Background_Disabled-1-5-0);
+
+$button-general-color-default: var(--triplex-next-Button-General_Color_Default-1-5-0);
+$button-general-color-hover: var(--triplex-next-Button-General_Color_Hover-1-5-0);
+$button-general-color-active: var(--triplex-next-Button-General_Color_Active-1-5-0);
+$button-general-color-disabled: var(--triplex-next-Button-General_Color_Disabled-1-5-0);
+
+$button-secondary-background-default: var(--triplex-next-Button-Secondary_Background_Default-1-5-0);
+$button-secondary-background-hover: var(--triplex-next-Button-Secondary_Background_Hover-1-5-0);
+$button-secondary-background-active: var(--triplex-next-Button-Secondary_Background_Active-1-5-0);
+$button-secondary-background-disabled: var(--triplex-next-Button-Secondary_Background_Disabled-1-5-0);
+
+// Dropdown
+$dropdown-background: var(--triplex-next-Dropdown-Background-1-5-0);
+$dropdown-shadow: var(--triplex-next-Dropdown-Shadow-1-5-0);
+
+$dropdown-list-color: var(--triplex-next-DropdownList-Color-1-5-0);
+$dropdown-list-background-default: var(--triplex-next-DropdownList-Background_Default-1-5-0);
+$dropdown-list-background-active: var(--triplex-next-DropdownList-Background_Active-1-5-0);
+$dropdown-list-background-selected: var(--triplex-next-DropdownList-Background_Selected-1-5-0);
+
+// Loader
+$loader-neutral-background: var(--triplex-next-Loader-Neutral_Background_Default-1-5-0);
+$loader-brand-background: var(--triplex-next-Loader-Brand_Background_Default-1-5-0);
+
+// Tabs
+$tabs-line-color-default: var(--triplex-next-TabsLine-Color_Default-1-5-0);
+$tabs-line-color-active: var(--triplex-next-TabsLine-Color_Active-1-5-0);
+$tabs-line-color-hover: var(--triplex-next-TabsLine-Color_Hover-1-5-0);
+$tabs-line-border-color-hover: var(--triplex-next-TabsLine-BorderColor_Hover-1-5-0);
+$tabs-line-border-color-active: var(--triplex-next-TabsLine-BorderColor_Active-1-5-0);
+$tabs-line-separator-color: var(--triplex-next-TabsLine-Separator_Color-1-5-0);
+$tabs-line-notification-color: var(--triplex-next-TabsLine-Notification_Color-1-5-0);
+
+// Radio
+$radio-background-default: var(--triplex-next-Radio-Background_Default-1-5-0);
+$radio-background-hover: var(--triplex-next-Radio-Background_Hover-1-5-0);
+$radio-background-disabled: var(--triplex-next-Radio-Background_Disabled-1-5-0);
+$radio-background-checked-default: var(--triplex-next-Radio-Background_Checked_Default-1-5-0);
+$radio-background-checked-hover: var(--triplex-next-Radio-Background_Checked_Hover-1-5-0);
+$radio-background-checked-disabled: var(--triplex-next-Radio-Background_Checked_Disabled-1-5-0);
+
+// Checkbox
+$checkbox-background-default: var(--triplex-next-Checkbox-Background_Default-1-5-0);
+$checkbox-background-hover: var(--triplex-next-Checkbox-Background_Hover-1-5-0);
+$checkbox-background-disabled: var(--triplex-next-Checkbox-Background_Disabled-1-5-0);
+$checkbox-background-checked-default: var(--triplex-next-Checkbox-Background_Checked_Default-1-5-0);
+$checkbox-background-checked-disabled: var(--triplex-next-Checkbox-Background_Checked_Disabled-1-5-0);
+
+// List
+$list-item-background: var(--triplex-next-ListItem-Background-1-5-0);
+$list-item-background-selected: var(--triplex-next-ListItem-Background_Selected-1-5-0);
+$list-item-background-dragging: var(--triplex-next-ListItem-Background_Dragging-1-5-0);
+
+// Chip
+$chip-background-default: var(--triplex-next-Chip-Background_Default-1-5-0);
+$chip-background-hover: var(--triplex-next-Chip-Background_Hover-1-5-0);
+$chip-background-active: var(--triplex-next-Chip-Background_Active-1-5-0);
+$chip-background-disabled: var(--triplex-next-Chip-Background_Disabled-1-5-0);
+$chip-background-selected-default: var(--triplex-next-Chip-Background_Selected_Default-1-5-0);
+$chip-background-selected-hover: var(--triplex-next-Chip-Background_Selected_Hover-1-5-0);
+$chip-background-selected-active: var(--triplex-next-Chip-Background_Selected_Active-1-5-0);
+$chip-background-selected-disabled: var(--triplex-next-Chip-Background_Selected_Disabled-1-5-0);
+
+// Card
+$card-static-general-background: var(--triplex-next-Card-Static_General_Background-1-5-0);
+$card-static-secondary-background: var(--triplex-next-Card-Static_Secondary_Background-1-5-0);
+$card-action-general-background: var(--triplex-next-Card-Action_General_Background-1-5-0);
+$card-action-general-background-hover: var(--triplex-next-Card-Action_General_Background_Hover-1-5-0);
+$card-action-general-background-selected: var(--triplex-next-Card-Action_General_Background_Selected-1-5-0);
+
+// Alert
+$alert-context-error-color: var(--triplex-next-AlertContext-Error_Color-1-5-0);
+$alert-context-info-color: var(--triplex-next-AlertContext-Info_Color-1-5-0);
+$alert-context-warning-color: var(--triplex-next-AlertContext-Warning_Color-1-5-0);
+$alert-context-system-color: var(--triplex-next-AlertContext-System_Color-1-5-0);
+
+$alert-process-error-background: var(--triplex-next-AlertProcess-Error_Background-1-5-0);
+$alert-process-info-background: var(--triplex-next-AlertProcess-Info_Background-1-5-0);
+$alert-process-warning-background: var(--triplex-next-AlertProcess-Warning_Background-1-5-0);
+$alert-process-system-background: var(--triplex-next-AlertProcess-System_Background-1-5-0);
+$alert-process-feature-background: var(--triplex-next-AlertProcess-Feature_Background-1-5-0);
+
+// Sizes
+$size-sm: 28px;
+$size-md: 40px;
+$size-lg: 56px;
+
+// Border Radius
+$border-radius-sm: 6px;
+$border-radius-md: 8px;
+$border-radius-lg: 10px;
+$border-radius-16: 16px;
+$border-radius-24: 24px;
+$border-radius-32: 32px;
+
+// Spacing
+$spacing-4: 4px;
+$spacing-8: 8px;
+$spacing-12: 12px;
+$spacing-16: 16px;
+$spacing-20: 20px;
+$spacing-24: 24px;
+$spacing-28: 28px;
+$spacing-32: 32px;
+
+// Grid
+$grid-columns: 12;
+$grid-gutter: 12px;
+
+// Z-index
+$z-index-dropdown: 1500;
+$z-index-loader: 10100;
+$z-index-tooltip: 10000;
+$z-index-overlay: 9999;
+
+// Transitions
+$transition-default: .2s ease-in-out;
+$transition-slow: .3s ease-in-out;
+
+// Shadows
+$shadow-default: var(--triplex-next-FormField-Shadow_Default-1-5-0);
+$shadow-active: var(--triplex-next-FormField-Shadow_Active-1-5-0);
+$shadow-error-active: var(--triplex-next-FormField-Shadow_Error_Active-1-5-0);
+$shadow-warning-active: var(--triplex-next-FormField-Shadow_Warning_Active-1-5-0);
+
+// Media Queries
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+// Other
+$page-background: var(--triplex-next-Page-Background-1-5-0);
+$divider-background: var(--triplex-next-Divider-Background-1-5-0);
+
+
+
+
+
+// --triplex-next-UploadZone-Background_Hover-1-5-0
+
+
+// :root[data-theme="light"] {
+//   --background-color: var(--triplex-next-ColorNeutral-60-1-1-1);
+//   --block-color: var(--triplex-next-ColorNeutral-100-1-1-1);
+//   --border-color: var(--triplex-next-ColorDarkNeutralAlpha-100-1-1-1);
+// }
+
+
+// :root[data-theme="dark"] {
+//   --background-color: var(--triplex-next-ColorDarkNeutral-60-1-1-1);
+//   --block-color: var(--triplex-next-ColorDarkNeutral-100-1-1-1);
+//   --border-color: var(--triplex-next-ColorNeutralAlpha-100-1-1-1);
+
+//   // .base-icon svg path{
+//   //   fill: red;
+//   // }
+
+// }
+
+
+
+// // CSS переменные для светлой темы
+// :root {
+// --triplex-next-ColorBrand-0-1-1-1: #1F3336;
+// --triplex-next-ColorBrand-10-1-1-1: #0B3A3C;
+// --triplex-next-ColorBrand-20-1-1-1: #006063;
+// --triplex-next-ColorBrand-30-1-1-1: #007777;
+// --triplex-next-ColorBrand-40-1-1-1: #008985;
+// --triplex-next-ColorBrand-50-1-1-1: #21A19A;
+// --triplex-next-ColorBrand-60-1-1-1: #19BDB0;
+// --triplex-next-ColorBrand-70-1-1-1: #4BD9CF;
+// --triplex-next-ColorBrand-80-1-1-1: #71ECDC;
+// --triplex-next-ColorBrand-90-1-1-1: #A8F5E9;
+// --triplex-next-ColorBrand-100-1-1-1: #E3FFFA;
+// --triplex-next-ColorDarkNeutralAlpha-0-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-ColorDarkNeutralAlpha-10-1-1-1: rgba(31, 31, 34, .95);
+// --triplex-next-ColorDarkNeutralAlpha-20-1-1-1: rgba(31, 31, 34, .85);
+// --triplex-next-ColorDarkNeutralAlpha-30-1-1-1: rgba(31, 31, 34, .75);
+// --triplex-next-ColorDarkNeutralAlpha-40-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-ColorDarkNeutralAlpha-50-1-1-1: rgba(31, 31, 34, .55);
+// --triplex-next-ColorDarkNeutralAlpha-60-1-1-1: rgba(31, 31, 34, .45);
+// --triplex-next-ColorDarkNeutralAlpha-70-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-ColorDarkNeutralAlpha-80-1-1-1: rgba(31, 31, 34, .25);
+// --triplex-next-ColorDarkNeutralAlpha-90-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-ColorDarkNeutralAlpha-100-1-1-1: rgba(31, 31, 34, .05);
+// --triplex-next-ColorDarkNeutral-0-1-1-1: #000000;
+// --triplex-next-ColorDarkNeutral-10-1-1-1: #171719;
+// --triplex-next-ColorDarkNeutral-20-1-1-1: #1B1B1D;
+// --triplex-next-ColorDarkNeutral-30-1-1-1: #1F1F22;
+// --triplex-next-ColorDarkNeutral-40-1-1-1: #262629;
+// --triplex-next-ColorDarkNeutral-50-1-1-1: #2D2D30;
+// --triplex-next-ColorDarkNeutral-60-1-1-1: #343437;
+// --triplex-next-ColorDarkNeutral-70-1-1-1: #3B3B3E;
+// --triplex-next-ColorDarkNeutral-80-1-1-1: #424245;
+// --triplex-next-ColorDarkNeutral-90-1-1-1: #49494C;
+// --triplex-next-ColorDarkNeutral-100-1-1-1: #4F4F52;
+// --triplex-next-ColorError-0-1-1-1: #443139;
+// --triplex-next-ColorError-10-1-1-1: #4E3741;
+// --triplex-next-ColorError-20-1-1-1: #A90024;
+// --triplex-next-ColorError-30-1-1-1: #BD002C;
+// --triplex-next-ColorError-40-1-1-1: #D10032;
+// --triplex-next-ColorError-50-1-1-1: #E60037;
+// --triplex-next-ColorError-60-1-1-1: #F80C45;
+// --triplex-next-ColorError-70-1-1-1: #FF5571;
+// --triplex-next-ColorError-80-1-1-1: #FFB1C1;
+// --triplex-next-ColorError-90-1-1-1: #FCE0E6;
+// --triplex-next-ColorError-100-1-1-1: #FFF0F3;
+// --triplex-next-ColorInfo-0-1-1-1: #313749;
+// --triplex-next-ColorInfo-10-1-1-1: #2E3A52;
+// --triplex-next-ColorInfo-20-1-1-1: #0A43B0;
+// --triplex-next-ColorInfo-30-1-1-1: #124FC2;
+// --triplex-next-ColorInfo-40-1-1-1: #0E57CC;
+// --triplex-next-ColorInfo-50-1-1-1: #1371E4;
+// --triplex-next-ColorInfo-60-1-1-1: #1297FE;
+// --triplex-next-ColorInfo-70-1-1-1: #66BEFF;
+// --triplex-next-ColorInfo-80-1-1-1: #8DD2FF;
+// --triplex-next-ColorInfo-90-1-1-1: #B8E6FF;
+// --triplex-next-ColorInfo-100-1-1-1: #E3F6FF;
+// --triplex-next-ColorNeutralAlpha-0-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-ColorNeutralAlpha-10-1-1-1: rgba(255, 255, 255, .95);
+// --triplex-next-ColorNeutralAlpha-20-1-1-1: rgba(255, 255, 255, .85);
+// --triplex-next-ColorNeutralAlpha-30-1-1-1: rgba(255, 255, 255, .75);
+// --triplex-next-ColorNeutralAlpha-40-1-1-1: rgba(255, 255, 255, .65);
+// --triplex-next-ColorNeutralAlpha-50-1-1-1: rgba(255, 255, 255, .55);
+// --triplex-next-ColorNeutralAlpha-60-1-1-1: rgba(255, 255, 255, .45);
+// --triplex-next-ColorNeutralAlpha-70-1-1-1: rgba(255, 255, 255, .35);
+// --triplex-next-ColorNeutralAlpha-80-1-1-1: rgba(255, 255, 255, .25);
+// --triplex-next-ColorNeutralAlpha-90-1-1-1: rgba(255, 255, 255, .15);
+// --triplex-next-ColorNeutralAlpha-100-1-1-1: rgba(255, 255, 255, .05);
+// --triplex-next-ColorNeutral-0-1-1-1: #CBCFD7;
+// --triplex-next-ColorNeutral-10-1-1-1: #D1D4DC;
+// --triplex-next-ColorNeutral-20-1-1-1: #D6D9E0;
+// --triplex-next-ColorNeutral-30-1-1-1: #DCDFE4;
+// --triplex-next-ColorNeutral-40-1-1-1: #DFE2E7;
+// --triplex-next-ColorNeutral-50-1-1-1: #E3E6EA;
+// --triplex-next-ColorNeutral-60-1-1-1: #E7E9EE;
+// --triplex-next-ColorNeutral-70-1-1-1: #EAEDF1;
+// --triplex-next-ColorNeutral-80-1-1-1: #EEF0F4;
+// --triplex-next-ColorNeutral-90-1-1-1: #F2F4F7;
+// --triplex-next-ColorNeutral-100-1-1-1: #FFFFFF;
+// --triplex-next-ColorSuccess-0-1-1-1: #28433E;
+// --triplex-next-ColorSuccess-10-1-1-1: #2A4C45;
+// --triplex-next-ColorSuccess-20-1-1-1: #00624C;
+// --triplex-next-ColorSuccess-30-1-1-1: #007353;
+// --triplex-next-ColorSuccess-40-1-1-1: #008B5C;
+// --triplex-next-ColorSuccess-50-1-1-1: #00C075;
+// --triplex-next-ColorSuccess-60-1-1-1: #00D67D;
+// --triplex-next-ColorSuccess-70-1-1-1: #3AF299;
+// --triplex-next-ColorSuccess-80-1-1-1: #8AFFB8;
+// --triplex-next-ColorSuccess-90-1-1-1: #B8FFD4;
+// --triplex-next-ColorSuccess-100-1-1-1: #E1FFEB;
+// --triplex-next-ColorSystem-0-1-1-1: #373C49;
+// --triplex-next-ColorSystem-10-1-1-1: #384156;
+// --triplex-next-ColorSystem-20-1-1-1: #47526D;
+// --triplex-next-ColorSystem-30-1-1-1: #57637F;
+// --triplex-next-ColorSystem-40-1-1-1: #697591;
+// --triplex-next-ColorSystem-50-1-1-1: #8291B3;
+// --triplex-next-ColorSystem-60-1-1-1: #95A3C1;
+// --triplex-next-ColorSystem-70-1-1-1: #A9B6D0;
+// --triplex-next-ColorSystem-80-1-1-1: #BFCADF;
+// --triplex-next-ColorSystem-90-1-1-1: #D6DEED;
+// --triplex-next-ColorSystem-100-1-1-1: #EEF3FC;
+// --triplex-next-ColorWarning-0-1-1-1: #463734;
+// --triplex-next-ColorWarning-10-1-1-1: #4F3E3B;
+// --triplex-next-ColorWarning-20-1-1-1: #E03400;
+// --triplex-next-ColorWarning-30-1-1-1: #E63D00;
+// --triplex-next-ColorWarning-40-1-1-1: #EF4C01;
+// --triplex-next-ColorWarning-50-1-1-1: #FD6508;
+// --triplex-next-ColorWarning-60-1-1-1: #FF7A17;
+// --triplex-next-ColorWarning-70-1-1-1: #FFB13B;
+// --triplex-next-ColorWarning-80-1-1-1: #FFD169;
+// --triplex-next-ColorWarning-90-1-1-1: #FFE7B1;
+// --triplex-next-ColorWarning-100-1-1-1: #FFF4DB;
+// --triplex-next-Button-General_Background_Active-1-1-1: #007777;
+// --triplex-next-Button-General_Background_Default-1-1-1: #21A19A;
+// --triplex-next-Button-General_Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-Button-General_Background_Hover-1-1-1: #19BDB0;
+// --triplex-next-Button-General_Color_Active-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Button-General_Color_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Button-General_Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Button-General_Color_Hover-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Button-General_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Button-Secondary_Background_Active-1-1-1: #DCDFE4;
+// --triplex-next-Button-Secondary_Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-Button-Secondary_Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-Button-Secondary_Background_Hover-1-1-1: #EAEDF1;
+// --triplex-next-Button-Secondary_Color_Active-1-1-1: #007777;
+// --triplex-next-Button-Secondary_Color_Default-1-1-1: #008985;
+// --triplex-next-Button-Secondary_Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Button-Secondary_Color_Hover-1-1-1: #21A19A;
+// --triplex-next-Button-Secondary_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Button-SecondaryLight_Background_Active-1-1-1: #DFE2E7;
+// --triplex-next-Button-SecondaryLight_Background_Default-1-1-1: #FFFFFF;
+// --triplex-next-Button-SecondaryLight_Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-Button-SecondaryLight_Background_Hover-1-1-1: #EEF0F4;
+// --triplex-next-Button-SecondaryLight_Color_Active-1-1-1: #007777;
+// --triplex-next-Button-SecondaryLight_Color_Default-1-1-1: #008985;
+// --triplex-next-Button-SecondaryLight_Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Button-SecondaryLight_Color_Hover-1-1-1: #21A19A;
+// --triplex-next-Button-SecondaryLight_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Button-Danger_Background_Active-1-1-1: #BD002C;
+// --triplex-next-Button-Danger_Background_Default-1-1-1: #E60037;
+// --triplex-next-Button-Danger_Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-Button-Danger_Background_Hover-1-1-1: #F80C45;
+// --triplex-next-Button-Danger_Color_Active-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Button-Danger_Color_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Button-Danger_Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Button-Danger_Color_Hover-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Button-Danger_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Button-Icon_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169;
+// --triplex-next-Button-Link_Color_Active-1-1-1: #007777;
+// --triplex-next-Button-Link_Color_Default-1-1-1: #008985;
+// --triplex-next-Button-Link_Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Button-Link_Color_Hover-1-1-1: #21A19A;
+// --triplex-next-Button-Link_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Checkbox-Background_Checked_Default-1-1-1: #21A19A;
+// --triplex-next-Checkbox-Background_Checked_Hover-1-1-1: #007777;
+// --triplex-next-Checkbox-Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-Checkbox-Background_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-Checkbox-BorderColor_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Checkbox-Checkmark_Fill_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Checkbox-Checkmark_Fill_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-Checkbox-Color_Default-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-Checkbox-Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-FormField-Background_Active-1-1-1: #F2F4F7;
+// --triplex-next-FormField-Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-FormField-Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-FormField-Background_Error-1-1-1: #FFF0F3;
+// --triplex-next-FormField-Background_Error_Hover-1-1-1: #FCE0E6;
+// --triplex-next-FormField-Background_Hover-1-1-1: #EAEDF1;
+// --triplex-next-FormField-Background_Warning-1-1-1: #FFF4DB;
+// --triplex-next-FormField-Background_Warning_Hover-1-1-1: #FFE7B1;
+// --triplex-next-FormField-Input_Color_Default-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-FormField-Input_Color_Disabled-1-1-1: rgba(31, 31, 34, .45);
+// --triplex-next-FormField-Target_Color_Default-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-FormField-Target_Color_Disabled-1-1-1: rgba(31, 31, 34, .45);
+// --triplex-next-FormField-Target_PlaceholderColor_Default-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-FormField-Label_Color_Default-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-FormField-Label_Color_Disabled-1-1-1: rgba(31, 31, 34, .45);
+// --triplex-next-FormField-Shadow_Active-1-1-1: 0 0 0 1px #21A19A inset;
+// --triplex-next-FormField-Shadow_Default-1-1-1: none;
+// --triplex-next-FormField-Shadow_Error_Active-1-1-1: 0 0 0 1px #E60037 inset;
+// --triplex-next-FormField-Shadow_Warning_Active-1-1-1: 0 0 0 1px #FD6508 inset;
+// --triplex-next-FormField-Placeholder_Color-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-Link-BorderColor_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Link-Text_Color_Active-1-1-1: #007777;
+// --triplex-next-Link-Text_Color_Default-1-1-1: #008985;
+// --triplex-next-Link-Text_Color_Hover-1-1-1: #21A19A;
+// --triplex-next-Loader-Neutral_Background_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Loader-Brand_Background_Default-1-1-1: #21A19A;
+// --triplex-next-LoaderWidget-Small_Backdrop_Default-1-1-1: rgba(255, 255, 255, .8);
+// --triplex-next-LoaderWidget-Middle_Backdrop_Default-1-1-1: #FFFFFF;
+// --triplex-next-LoaderWidget-Middle_Background_Default-1-1-1: #EEF0F4;
+// --triplex-next-Dropdown-Background-1-1-1: #FFFFFF;
+// --triplex-next-Dropdown-Shadow-1-1-1: 0px 2px 7px rgba(31, 31, 34, 0.25);
+// --triplex-next-DropdownList-Background_Active-1-1-1: #F2F4F7;
+// --triplex-next-DropdownList-Background_Default-1-1-1: none;
+// --triplex-next-DropdownList-Background_Selected-1-1-1: #DCDFE4;
+// --triplex-next-DropdownList-Color-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-DropdownMobile-Backdrop-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-DropdownMobile-Border_Color-1-1-1: #D6D9E0;
+// --triplex-next-DropdownMobile-Content_Background-1-1-1: #FFFFFF;
+// --triplex-next-DropdownMobile-Footer_Background-1-1-1: #FFFFFF;
+// --triplex-next-DropdownMobile-Header_Background-1-1-1: #F2F4F7;
+// --triplex-next-DropdownMobileList-Active_Background-1-1-1: #F2F4F7;
+// --triplex-next-DropdownMobileList-Selected_Background-1-1-1: #DCDFE4;
+// --triplex-next-Tabs-Background-1-1-1: #F2F4F7;
+// --triplex-next-Tabs-Tab_Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-Tabs-Tab_Background_Hover-1-1-1: #DFE2E7;
+// --triplex-next-Tabs-Tab_Background_Selected-1-1-1: #FFFFFF;
+// --triplex-next-Tabs-Tab_BorderColor_Default-1-1-1: #F2F4F7;
+// --triplex-next-Tabs-Tab_BorderColor_Focus-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Typography-Primary_Color-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-Typography-Complementary_Color-1-1-1: rgba(31, 31, 34, .85);
+// --triplex-next-Typography-Secondary_Color-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-Typography-Tertiary_Color-1-1-1: rgba(31, 31, 34, .55);
+// --triplex-next-Typography-Disabled_Color-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Typography-Brand_Color-1-1-1: #008985;
+// --triplex-next-Typography-Info_Color-1-1-1: #0E57CC;
+// --triplex-next-Typography-Success_Color-1-1-1: #008B5C;
+// --triplex-next-Typography-Error_Color-1-1-1: #D10032;
+// --triplex-next-Typography-Warning_Color-1-1-1: #EF4C01;
+// --triplex-next-Typography-System_Color-1-1-1: #697591;
+// --triplex-next-Tooltip-Background-1-1-1: #1B1B1D;
+// --triplex-next-Tooltip-Color-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Tooltip-Link_Desktop_Color_Active-1-1-1: #008985;
+// --triplex-next-Tooltip-Link_Desktop_Color_Default-1-1-1: #19BDB0;
+// --triplex-next-Tooltip-Link_Desktop_Color_Hover-1-1-1: #4BD9CF;
+// --triplex-next-Tooltip-Link_Desktop_Shadow_Focus-1-1-1: 0 0 0 1px #FFD169;
+// --triplex-next-Tooltip-Link_Mobile_Color_Active-1-1-1: #007777;
+// --triplex-next-Tooltip-Link_Mobile_Color_Default-1-1-1: #008985;
+// --triplex-next-Tooltip-Link_Mobile_Color_Hover-1-1-1: #21A19A;
+// --triplex-next-Tooltip-Link_Mobile_Shadow_Focus-1-1-1: 0 0 0 1px #FFDD64;
+// --triplex-next-AlertContext-Error_Color-1-1-1: #D10032;
+// --triplex-next-AlertContext-Info_Color-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-AlertContext-System_Color-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-AlertContext-Warning_Color-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-AlertProcess-Info_Background-1-1-1: #E3F6FF;
+// --triplex-next-AlertProcess-Warning_Background-1-1-1: #FFF4DB;
+// --triplex-next-AlertProcess-Error_Background-1-1-1: #FFF0F3;
+// --triplex-next-AlertProcess-System_Background-1-1-1: #EEF3FC;
+// --triplex-next-AlertProcess-Feature_Background-1-1-1: #E3FFFA;
+// --triplex-next-Overlay-Background-1-1-1: rgba(255, 255, 255, .8);
+// --triplex-next-Overlay-Panel_Background-1-1-1: #FFFFFF;
+// --triplex-next-ListItem-Background-1-1-1: #FFFFFF;
+// --triplex-next-ListItem-Background_Dragging-1-1-1: #FFFFFF;
+// --triplex-next-ListItem-Background_Selected-1-1-1: #F2F4F7;
+// --triplex-next-ListItem-Shadow-1-1-1: 0 2px 7px rgba(31, 31, 34, 0.25);
+// --triplex-next-ListItemControlsButton-Background-1-1-1: #F2F4F7;
+// --triplex-next-ListItemControlsButton-Color-1-1-1: #171719;
+// --triplex-next-ListMaster-Background-1-1-1: #FFFFFF;
+// --triplex-next-ListMaster-Footer_Background-1-1-1: #DCDFE4;
+// --triplex-next-ListMaster-Footer_Color-1-1-1: #EAEDF1;
+// --triplex-next-ListMaster-Header_Background-1-1-1: #DCDFE4;
+// --triplex-next-ListMaster-Header_Color-1-1-1: #EAEDF1;
+// --triplex-next-Page-Background-1-1-1: #EAEDF1;
+// --triplex-next-Radio-Background_Checked_Default-1-1-1: #21A19A;
+// --triplex-next-Radio-Background_Checked_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-Radio-Background_Checked_Hover-1-1-1: #007777;
+// --triplex-next-Radio-Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-Radio-Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-Radio-Background_Hover-1-1-1: #19BDB0;
+// --triplex-next-Radio-BorderColor_Focused-1-1-1: 0 0 0 1px #FFD169 inset;
+// --triplex-next-Radio-Color_Default-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-Radio-Color_Disabled-1-1-1: rgba(31, 31, 34, .35);
+// --triplex-next-Radio-Dot_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-Radio-Dot_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-UploadZone-Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-UploadZone-Background_Hover-1-1-1: #EAEDF1;
+// --triplex-next-UploadZone-BorderColor_Default-1-1-1: rgba(31, 31, 34, .45);
+// --triplex-next-UploadZone-DragArea_Background-1-1-1: #F2F4F7;
+// --triplex-next-UploadZone-DragArea_BorderColor-1-1-1: #21A19A;
+// --triplex-next-Pagination-PageButton_Background_Active-1-1-1: #E3E6EA;
+// --triplex-next-Pagination-PageButton_Background_Hover-1-1-1: #F2F4F7;
+// --triplex-next-Pagination-PageButton_Background_Selected-1-1-1: #E3E6EA;
+// --triplex-next-Pagination-PageButton_BorderColor_Focus-1-1-1: #FFD169;
+// --triplex-next-Pagination-PageButton_Color-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-Card-Static_General_Background-1-1-1: #FFFFFF;
+// --triplex-next-Card-Static_Secondary_Background-1-1-1: #F2F4F7;
+// --triplex-next-Card-Action_General_Background-1-1-1: #FFFFFF;
+// --triplex-next-Card-Action_General_Background_Hover-1-1-1: #FFFFFF;
+// --triplex-next-Card-Action_General_Background_Selected-1-1-1: #F2F4F7;
+// --triplex-next-Card-Action_General_Background_Selected_Hover-1-1-1: #EAEDF1;
+// --triplex-next-Card-Action_Secondary_Background-1-1-1: #F2F4F7;
+// --triplex-next-Card-Action_Secondary_Background_Hover-1-1-1: #E7E9EE;
+// --triplex-next-Card-Action_Secondary_Background_Selected-1-1-1: #DFE2E7;
+// --triplex-next-Card-Action_Secondary_Background_Selected_Hover-1-1-1: #DFE2E7;
+// --triplex-next-Card-BorderColor_Focus-1-1-1: #FFD169;
+// --triplex-next-Card-Shadow_Default-1-1-1: 0 0 7px 0 rgba(31, 31, 34, 0.25);
+// --triplex-next-Card-Shadow_Hover-1-1-1: 0 0 14px 0 rgba(31, 31, 34, 0.25);
+// --triplex-next-Skeleton-BackgroundColor_Light_Start-1-1-1: #F2F4F7;
+// --triplex-next-Skeleton-BackgroundColor_Light_End-1-1-1: #DFE2E7;
+// --triplex-next-Skeleton-BackgroundColor_Dark_Start-1-1-1: rgba(31, 31, 34, .05);
+// --triplex-next-Skeleton-BackgroundColor_Dark_End-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControl-General_1_Background-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControl-General_2_Background-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControl-Secondary_1_Background-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControl-Secondary_2_Background-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-General_1_Color_Default-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-SegmentedControlSegment-General_1_Color_Hover-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-General_1_Color_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControlSegment-General_1_Color_Selected_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-SegmentedControlSegment-General_1_Color_Selected_Hover-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-SegmentedControlSegment-General_1_Color_Selected_Disabled-1-1-1: rgba(255, 255, 255, .25);
+// --triplex-next-SegmentedControlSegment-General_1_Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControlSegment-General_1_Background_Hover-1-1-1: #DFE2E7;
+// --triplex-next-SegmentedControlSegment-General_1_Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControlSegment-General_1_Background_Selected_Default-1-1-1: #3B3B3E;
+// --triplex-next-SegmentedControlSegment-General_1_Background_Selected_Hover-1-1-1: #49494C;
+// --triplex-next-SegmentedControlSegment-General_1_Background_Selected_Disabled-1-1-1: #343437;
+// --triplex-next-SegmentedControlSegment-General_2_Color_Default-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-SegmentedControlSegment-General_2_Color_Hover-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-General_2_Color_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControlSegment-General_2_Color_Selected_Default-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-SegmentedControlSegment-General_2_Color_Selected_Hover-1-1-1: rgba(255, 255, 255, 1);
+// --triplex-next-SegmentedControlSegment-General_2_Color_Selected_Disabled-1-1-1: rgba(255, 255, 255, .25);
+// --triplex-next-SegmentedControlSegment-General_2_Background_Default-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-General_2_Background_Hover-1-1-1: #EEF0F4;
+// --triplex-next-SegmentedControlSegment-General_2_Background_Disabled-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-General_2_Background_Selected_Default-1-1-1: #3B3B3E;
+// --triplex-next-SegmentedControlSegment-General_2_Background_Selected_Hover-1-1-1: #49494C;
+// --triplex-next-SegmentedControlSegment-General_2_Background_Selected_Disabled-1-1-1: #343437;
+// --triplex-next-SegmentedControlSegment-Secondary_1_Color_Default-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-SegmentedControlSegment-Secondary_1_Color_Hover-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-Secondary_1_Color_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControlSegment-Secondary_1_Color_Selected_Default-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-Secondary_1_Color_Selected_Hover-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-Secondary_1_Color_Selected_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControlSegment-Secondary_1_Background_Default-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControlSegment-Secondary_1_Background_Hover-1-1-1: #DFE2E7;
+// --triplex-next-SegmentedControlSegment-Secondary_1_Background_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControlSegment-Secondary_1_Background_Selected_Default-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-Secondary_1_Background_Selected_Hover-1-1-1: #DFE2E7;
+// --triplex-next-SegmentedControlSegment-Secondary_1_Background_Selected_Disabled-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-Secondary_2_Color_Default-1-1-1: rgba(31, 31, 34, .65);
+// --triplex-next-SegmentedControlSegment-Secondary_2_Color_Hover-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-Secondary_2_Color_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControlSegment-Secondary_2_Color_Selected_Default-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-Secondary_2_Color_Selected_Hover-1-1-1: rgba(31, 31, 34, 1);
+// --triplex-next-SegmentedControlSegment-Secondary_2_Color_Selected_Disabled-1-1-1: rgba(31, 31, 34, .15);
+// --triplex-next-SegmentedControlSegment-Secondary_2_Background_Default-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-Secondary_2_Background_Hover-1-1-1: #EEF0F4;
+// --triplex-next-SegmentedControlSegment-Secondary_2_Background_Disabled-1-1-1: #FFFFFF;
+// --triplex-next-SegmentedControlSegment-Secondary_2_Background_Selected_Default-1-1-1: #E3E6EA;
+// --triplex-next-SegmentedControlSegment-Secondary_2_Background_Selected_Hover-1-1-1: #D6D9E0;
+// --triplex-next-SegmentedControlSegment-Secondary_2_Background_Selected_Disabled-1-1-1: #F2F4F7;
+// --triplex-next-SegmentedControlSegment-BorderColor_Default-1-1-1: transparent;
+// --triplex-next-SegmentedControlSegment-BorderColor_Focus-1-1-1: #FFD169;
+// --triplex-next-HeaderPage-Background-1-1-1: #FFFFFF;
+// --triplex-next-FooterPage-Background-1-1-1: #FFFFFF;
+// --triplex-next-Island-Type1_Background-1-1-1: #FFFFFF;
+// --triplex-next-Island-Type2_Background-1-1-1: rgba(255, 255, 255, .35);
+// --triplex-next-Island-Type3_Background-1-1-1: #F2F4F7;
+// --triplex-next-Island-Type1_Shadow-1-1-1: 0 0 0 1px #FFFFFF inset;
+// --triplex-next-Island-Type2_Shadow-1-1-1: 0 0 0 1px #FFFFFF inset;
+// --triplex-next-Island-Type3_Shadow-1-1-1: 0 0 0 1px #F2F4F7 inset;
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

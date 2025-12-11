@@ -1,0 +1,40 @@
+@import "../../shared/style/unification.scss";
+
+.navigationbar{
+    height: 100vh;
+    width: 46px;
+    min-width: 46px;
+    background-color: $background-color;
+    display: flex;
+    position: relative;
+}
+
+.navigationbar__items{
+    justify-self: center;
+    align-self: center;
+    width: 100%;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.navigationbar__item{
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+    cursor: pointer;
+    transition: 0.8s;
+}
+
+.navigationbar__item:hover{
+    transform: scale(1.1);
+    transition: 0.8s;
+}

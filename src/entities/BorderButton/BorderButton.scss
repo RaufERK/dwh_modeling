@@ -1,0 +1,41 @@
+@import "../../shared/style/unification.scss";
+
+.border-button{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding-inline: 10px;
+    border-radius: 8px;
+    background: none;
+    border: 1px solid $primary-main-color-light;
+    cursor: pointer;
+    align-items: center;
+    height: 30px;
+}
+
+.border-button:hover{
+    opacity: 0.7;
+}
+
+.border-button__text{
+    height: 20px;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $primary-main-color-light;
+    user-select: none;
+    height: min-content;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

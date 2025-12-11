@@ -1,0 +1,70 @@
+@import "../../shared/style/unification.scss";
+
+.save-version-popup{
+    width: 416px;
+    border-radius: 16px;
+    background-color: $block-color;
+    padding: 32px;
+    position: relative;
+}
+
+.save-version-popup__title{
+    font-family: 'SBSansDisplaySemibold';
+    font-size: 24px;
+    color: $text-color;
+    user-select: none;
+}
+
+.save-version-popup__input-title{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $text-color;
+    margin-top: 13px;
+    user-select: none;
+    margin-bottom: 5px;
+}
+
+.save-version-popup__input{
+    all: unset;
+    border: 1px solid rgb($black-color-light, 0.04);
+    background-color: $gray-color-light-3;
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    box-sizing: border-box;
+    padding-inline: 9px;
+    margin-top: 5px;
+}
+
+.save-version-popup__bottom-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    margin-top: 30px;
+}
+
+.save-version-popup__header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+    margin-bottom: 19px;
+}
+
+.save-version-popup__cancel-icon{
+    cursor: pointer;
+    align-self: center;
+}
+
+.save-version-popup__cross-icon{
+    position: absolute;
+    top: 5px;
+    right: -25px;
+    cursor: pointer;
+
+}

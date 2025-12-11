@@ -1,0 +1,100 @@
+@import "../../shared/style/unification.scss";
+
+.switcher{
+    background-color: $gray-color-light-3;
+    border-radius: 8px;
+    padding-inline: 8px;
+    overflow: hidden;
+    padding-top: 8px;
+}
+
+.switcher__header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    cursor: pointer;
+    padding: 0;
+    justify-items: center;
+    padding-bottom: 8px;
+}
+
+.switcher__left-info{
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    align-items: center;
+}
+
+.switcher__value{
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+}
+
+.switcher__chevron--open{
+    transform: rotate(180deg);
+}
+
+.switcher__item-separator{
+    height: 1px;
+    width: 100%;
+    background-color: $gray-color-light-5;
+    margin-bottom: 8px;
+}
+
+.switcher__item-content{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.switcher__item-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.switcher__item-name{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+}
+
+.switcher__item-description{
+    font-size: 11px;
+    font-family: 'SB Sans Display';
+    color: $border-color;
+    user-select: none;
+}
+
+.switcher__highlited{
+    color: $primary-main-color-light;
+}
+
+.switcher__item{
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    padding-block: 5px;
+    cursor: pointer;
+}
+
+.switcher__item:hover{
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    padding-block: 5px;
+    background-color: $gray-color-light-4;
+    margin-inline: -8px;
+    padding-inline: 8px;
+}
+
+
+
+
+

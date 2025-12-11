@@ -1,0 +1,57 @@
+@import "../../shared/style/unification.scss";
+
+.layers{
+    width: min-content;
+    display: flex;
+    flex-direction: row;
+    height: 40px;
+    align-items: center;
+    position: relative;
+}
+
+.layers__icon{
+    cursor: pointer;
+}
+
+.layers__window{
+    position: absolute;
+    top: 50px;
+    background-color: $block-color;
+    border-radius: 8px;
+    border: 1px solid $border-color;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+}
+
+.layers__item{
+    display: flex;
+    flex-direction: row;
+    padding-block: 4px;
+    cursor: pointer;
+}
+
+.layers__item--mute{
+    display: flex;
+    flex-direction: row;
+    padding-block: 4px;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.layers__item-icon{
+    padding-inline: 8px;
+}
+
+.layers__item:hover{
+    // opacity: 0.5;
+}
+
+.layers__text{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    padding-right: 8px;
+}

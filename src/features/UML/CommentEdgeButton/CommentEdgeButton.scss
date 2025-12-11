@@ -1,0 +1,27 @@
+@import "../../../shared/style/unification.scss";
+
+.comment-edge-button{
+    display: flex;
+    background-color: $block-color;
+    border: 1px solid $border-color;
+    border-radius: 20px;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.comment-edge-button__indicator{
+    display: flex;
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: red;
+    right: 1px;
+    top: 0;
+    border-radius: 10px;
+}
+
+.comment-edge-button__comment-container{
+    position: absolute;
+    left: 40px;
+    top: 0;
+}

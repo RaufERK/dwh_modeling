@@ -1,0 +1,32 @@
+@import "../../shared/style/unification.scss";
+
+.transformation-module-page__editable{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: 75px;
+    height: calc(100% - 75px);
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.transformation-module-page__tools{
+    display: flex;
+    flex-direction: row;
+}
+
+.transformation-module-page{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.transformation-module-page__top-bar{
+    width: 100%;
+    position: absolute;
+    background-color: $block-color;
+    display: flex;
+    flex-direction: column;
+    left: 0;
+    right: 0;
+}

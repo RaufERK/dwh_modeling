@@ -1,0 +1,83 @@
+@import "../../../../../../shared/style/unification.scss";
+
+.black-select-field{
+    position: relative;
+}
+
+.black-select-field__field{
+    font-family: 'SB Sans Display';
+    color: $light-font-color-light;
+    font-size: 12px;
+    border: 1px solid $main-font-color-gray;
+    padding: 5px;
+    border-radius: 5px;
+    width: 50%;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    width: 80px;
+    cursor: pointer;
+    position: relative;
+}
+
+.black-select-field__field--open{
+    font-family: 'SB Sans Display';
+    color: $light-font-color-light;
+    font-size: 12px;
+    border: 1px solid $main-font-color-gray;
+    padding: 5px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    width: 50%;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    width: 80px;
+    cursor: pointer;
+    position: relative;
+}
+
+.black-select-field__arrow--open{
+    transition: 0.3s;
+}
+
+.black-select-field__arrow--close{
+    transform: rotate(180deg);
+    transition: 0s;
+}
+
+.black-select-field__list{
+    position: absolute;
+    top: 24px;
+    background-color: $black-color-light;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    width: 90px;
+    border: 1px solid $main-font-color-gray;
+    overflow: scroll;
+    // max-height: 100px;
+    z-index: 2000;
+}
+
+.black-select-field__scroll-data{
+    display: flex;
+    width: 80px;
+    flex-direction: column;
+}
+
+.black-select-field__item{
+    font-family: 'SB Sans Display';
+    color: $light-font-color-light;
+    padding: 5px;
+    width: 100%;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.black-select-field__item:hover{
+    background-color: rgb(48, 48, 48);
+}
+
+.black-select-field__state--disabled{
+    color: $main-font-color-gray;
+}

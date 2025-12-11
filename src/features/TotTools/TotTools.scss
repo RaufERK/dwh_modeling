@@ -1,0 +1,14 @@
+@import "../../shared/style/unification.scss";
+
+.tottools{
+    width: min-content;
+    display: flex;
+    flex-direction: row;
+    // padding-inline: 8px;
+    // gap: 10px;
+    height: 40px;
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+    justify-content: center;
+}

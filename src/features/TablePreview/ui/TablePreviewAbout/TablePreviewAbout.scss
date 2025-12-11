@@ -1,0 +1,60 @@
+@import "../../../../shared/style/unification.scss";
+
+.table-preview-about__main-content{
+    padding-left: 15px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.table-preview-about__input{
+    width: 400px;
+}
+
+.table-preview-about__name{
+    font-family: 'SB Sans Display';
+}
+
+.table-preview-about__description{
+    font-family: 'SB Sans Display';
+    background-color: $hover-color;
+    border-radius: 6px;
+    padding-inline: 12px;
+    padding-block: 14px;
+    max-width: 300px;
+    user-select: none;
+}
+
+.table-preview-about__name{
+    background-color: $hover-color;
+    border-radius: 6px;
+    padding-inline: 12px;
+    padding-block: 14px;
+    max-width: 300px;
+    user-select: none;
+}
+
+.table-preview-about__tags{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.table-preview-about__tag{
+    background-color: $hover-color;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    border-radius: 18px;
+    padding-inline: 10px;
+    padding-block: 8px;
+    user-select: none;
+}
+
+.table-preview-about__title{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    margin-top: 8px;
+}

@@ -1,0 +1,111 @@
+@import "../../shared/style/unification.scss";
+
+.info-popup__input-name{
+    margin-top: 10px;
+}
+
+.info-popup{
+    background-color: rgb(0, 0, 0, 0.5);
+    z-index: 1000;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-popup__block{
+    width: 416px;
+    border-radius: 15px;
+    background-color: $block-color;
+    padding: 17px;
+    position: relative;
+}
+
+.info-popup__title{
+    font-family: 'SB Sans Display';
+    font-size: 24px;
+    color: $black-color-light;
+    user-select: none;
+}
+
+.info-popup__text{
+    font-family: 'SB Sans Display';
+    font-size: 15px;
+    color: $black-color-light;
+    margin-block: 20px;
+    user-select: none;
+}
+
+.info-popup__input-title{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $black-color-light;
+    margin-top: 13px;
+    user-select: none;
+}
+
+.info-popup__input{
+    all: unset;
+    border: 1px solid rgb($black-color-light, 0.04);
+    background-color: $gray-color-light-3;
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    box-sizing: border-box;
+    padding-inline: 9px;
+
+    margin-top: 5px;
+}
+
+.info-popup__bottom-container{
+    margin: -17px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+    padding-inline: 24px;
+    padding-block: 12px;
+
+    -webkit-box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+    -moz-box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+    box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+}
+
+.info-popup__cancel-btn{
+    border-radius: 8px;
+    background-color: $gray-color-light-3;
+    padding-block: 16px;
+    padding-inline: 32px;
+    font-size: 16px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    cursor: pointer;
+}
+
+.info-popup__save-btn{
+    border-radius: 8px;
+    background-color: $primary-main-color-light;
+    padding-block: 16px;
+    padding-inline: 32px;
+    font-size: 16px;
+    font-family: 'SB Sans Display';
+    color: $light-font-color-light;
+    user-select: none;
+    cursor: pointer;
+}
+
+.info-popup__cross-icon{
+    position: absolute;
+    top: 5px;
+    right: -25px;
+    cursor: pointer;
+}

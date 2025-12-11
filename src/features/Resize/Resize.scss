@@ -1,0 +1,28 @@
+@import "../../shared/style/unification.scss";
+
+.resize{
+    width: min-content;
+    display: flex;
+    flex-direction: row;
+    height: 40px;
+    align-items: center;
+}
+
+.resize__size{
+    font-size: 15px;
+    font-family: 'SB Sans Display';
+    display: flex;
+    flex-wrap: nowrap;
+    text-wrap: nowrap;
+    width: 43px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    user-select: none;
+    color: $text-color;
+}
+
+.resize_button{
+    cursor: pointer;
+    padding: 10px;
+}

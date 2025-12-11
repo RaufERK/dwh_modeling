@@ -1,0 +1,151 @@
+@import "../../../../shared/style/unification.scss";
+
+.history-item{
+    display: flex;
+    flex-direction: row;
+}
+
+.history-item__indicator-container{
+    height: calc(100% + 22px);
+    display: flex;
+    flex-direction: column;
+    margin-top: -12px;
+    align-items: center;
+}
+
+.history-item__indicator-border--none{
+    border: 1.5px solid $primary-main-color-light;
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.history-item__indicator-border{
+    border: 1.5px solid $primary-main-color-light;
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  $primary-main-color-light;
+    transition-delay: 0.5s;
+}
+
+.history-item__indicator{
+    background-color: $primary-main-color-light;
+    border: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    transform: scale(0.0);
+    transition: 0.5s;
+}
+
+.history-item__indicator--active{
+    background-color: $primary-main-color-light;
+    border: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.history-item__indicator-line{
+    border-left: 2px dashed $primary-main-color-light;
+    flex-grow: 1;
+    width: 0px;
+}
+
+.history-item__indicator-line--none{
+    flex-grow: 1;
+}
+
+.history-item__item{
+    background-color: $block-color;
+    border-radius: 8px;
+    // width: 100%;
+    padding-inline: 15px;
+    padding-block: 20px;
+    display: flex;
+    flex-grow: 1;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 2px solid $border-color;
+}
+
+.history-item__item--active{
+    background-color: $block-color;
+    border-radius: 8px;
+    // width: 100%;
+    padding-inline: 15px;
+    padding-block: 20px;
+    display: flex;
+    flex-grow: 1;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 2px solid $border-color;
+    margin-left: 20px;
+
+    -webkit-box-shadow: 1px 0px 8px rgb($primary-main-color-light, 0.5);
+    -moz-box-shadow: 1px 0px 8px rgb($primary-main-color-light, 0.5);
+    box-shadow: 1px 0px 8px rgb($primary-main-color-light, 0.5);
+}
+
+.history-item__item-info{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.history-item__item-name{
+    font-family: 'SB Sans Semibold';
+    font-size: 16px;
+    color: $text-color;
+    user-select: none;
+}
+
+.history-item__item-comment{
+    font-family: 'SB Sans Display';
+    font-size: 14px;
+    color: $text-color;
+    user-select: none;
+}
+
+.history-item__bottom-text-container{
+    display: flex;
+    flex-direction: row;
+}
+
+.history-item__author{
+    width: 250px;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $main-font-color-gray;
+    user-select: none;
+}
+
+.history-item__date{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $main-font-color-gray;
+    user-select: none;
+}
+
+.history-item__button{
+    align-self: flex-end;
+}
+
+.history-item__active-status{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $text-color;
+    height: min-content;
+    padding-inline: 15px;
+    padding-block: 12px;
+    align-self: flex-end;
+    user-select: none;
+}

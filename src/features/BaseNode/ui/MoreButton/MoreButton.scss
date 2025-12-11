@@ -1,0 +1,27 @@
+@import '../../../../shared/style/unification.scss';
+
+
+.more-button__icon{
+    cursor: pointer;
+}
+
+
+.more-button__menu-list{
+    background-color: $block-color;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    gap: 10px;
+}
+
+.more-button__item{
+    cursor: pointer;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    text-wrap: nowrap;
+    color: $text-color;
+    width: 100%;
+    height: auto;
+}

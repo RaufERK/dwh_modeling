@@ -1,0 +1,85 @@
+@import "../../shared/style/unification.scss";
+
+.explorer{
+    display: flex;
+    flex-direction: column;
+    background-color: $block-color;
+    border-right: 1px solid $border-color;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 900;
+    overflow: hidden;
+    padding-inline: 16px;
+    padding-top: 16px;
+}
+
+.explorer__input-container{
+    width: 100%;
+    position: relative;
+    flex-shrink: 0;
+    margin-bottom: 15px;
+}
+
+.explorer__search-input{
+    width: 100%;
+}
+
+.explorer__filter-icon{
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.explorer__content{
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.explorer__pull-line{
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    height: 100%;
+    cursor: col-resize;
+}
+
+.explorer__pull-line:hover, .explorer__pull-line--dragging{
+    background-color: $primary-main-color-light;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,43 @@
+@import "../../shared/style/unification.scss";
+
+.header{
+    background-color: $block-color;;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-block: 7px;
+    padding-inline: 25px;
+
+    -webkit-box-shadow: 1px 4px 31px -8px rgba(122, 122, 122, 0.24);
+    -moz-box-shadow: 1px 4px 31px -8px rgba(122, 122, 122, 0.24);
+    box-shadow: 1px 4px 31px -8px rgba(122, 122, 122, 0.24);
+}
+
+.header__title{
+    color: #198CFE;
+    font-size: 20px;
+    font-family: 'SB Sans Display';
+    display: flex;
+    align-items: center;
+    user-select: none;
+}
+
+.header__button-container{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    border: 1px solid $border-color;
+}
+
+.header__button{
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: #198CFE;
+    border: 2px solid #198CFE;
+    border-radius: 8px;
+    padding-inline: 15px;
+    padding-block: 12px;
+    cursor: pointer;
+    user-select: none;
+}
+

@@ -1,0 +1,66 @@
+@import "../../../../../../shared/style/unification.scss";
+
+.attribute-key{
+    position: relative;
+    display: flex;
+    overflow: visible;
+}
+
+.attribute-key-select{
+    background-color: $primary-main-color-light;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: min-content;
+
+    border-radius: 5px;
+    z-index: 1000;
+
+    // -webkit-box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+    // -moz-box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+    // box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+}
+
+.attribute-key-select__wraper{
+    position: absolute;
+    top: 0px;
+    left: 22px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.attribute-key__icon{
+    cursor: pointer;
+}
+
+.attribute-key-select__item{
+    background-color: $black-color-light;
+    color: $light-font-color-light;
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    padding: 5px;
+    cursor: pointer;
+}
+
+.attribute-key-select__item--open{
+    background-color: $primary-main-color-light;
+    color: $light-font-color-light;
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    padding: 5px;
+    cursor: pointer;  
+}
+
+.attribute-key-select__active-key{
+    color: $primary-main-color-light;
+    font-size: 15px;
+    font-family: 'SB Sans Display';
+    cursor: pointer;
+}
+
+.attribute-key-select__item:hover{
+    background-color: $primary-main-color-light;
+}
+
+

@@ -1,0 +1,52 @@
+@import "../../shared/style/unification.scss";
+
+.history{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: $background-2-color;
+}
+
+.history__top-container{
+    padding-inline: 35px;
+    // padding-block: 15px;
+    height: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.history__top-container-title{
+    font-family: 'SB Sans Display';
+    font-size: 24px;
+    color: $text-color;
+    user-select: none;
+}
+
+.history__cross-btn{
+    cursor: pointer;
+}
+
+.history__scroll{
+    background-color: $block-color;
+    border-radius: 16px 16px 0px 0px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    top: 10%;
+    overflow: scroll;
+    display: flex;
+}
+
+.history__list{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-inline: 50px;
+    width: 100%;
+    padding-top: 50px;
+}
+
+

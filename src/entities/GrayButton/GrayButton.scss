@@ -1,0 +1,42 @@
+@import "../../shared/style/unification.scss";
+
+.gray-button{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding-inline: 10px;
+    border-radius: 8px;
+    background: none;
+    border: none;
+    background-color: $hover-color;
+    cursor: pointer;
+    align-items: center;
+    height: 30px;
+}
+
+.gray-button:hover{
+    opacity: 0.7;
+}
+
+.gray-button__text{
+    height: 20px;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

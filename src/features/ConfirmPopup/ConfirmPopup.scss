@@ -1,0 +1,70 @@
+@import "../../shared/style/unification.scss";
+
+.confirm-popup{
+    width: 416px;
+    border-radius: 15px;
+    background-color: $block-color;
+    padding: 17px;
+    position: relative;
+}
+
+.confirm-popup__title{
+    font-family: 'SB Sans Display';
+    font-size: 24px;
+    color: $text-color;
+    user-select: none;
+}
+
+.confirm-popup__input-title{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $text-color;
+    margin-top: 13px;
+    user-select: none;
+}
+
+.confirm-popup__info{
+    font-family: 'SB Sans Display';
+    font-size: 15px;
+    color: $text-color;
+    margin-block: 20px;
+    user-select: none;
+}
+
+.confirm-popup__input{
+    all: unset;
+    border: 1px solid rgb($black-color-light, 0.04);
+    background-color: $gray-color-light-3;
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    box-sizing: border-box;
+    padding-inline: 9px;
+
+    margin-top: 5px;
+}
+
+.confirm-popup__bottom-container{
+    margin: -17px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+    padding-inline: 15px;
+    padding-block: 12px;
+
+    -webkit-box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+    -moz-box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+    box-shadow: 1px 0px 4px rgba(122, 122, 122, 0.24);
+}
+
+.confirm-popup__cross-icon{
+    position: absolute;
+    top: 5px;
+    right: -25px;
+    cursor: pointer;
+}

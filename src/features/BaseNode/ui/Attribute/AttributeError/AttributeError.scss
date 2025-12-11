@@ -1,0 +1,29 @@
+@import "../../../../../shared/style/unification.scss";
+
+.attribute-error{
+    position: relative;
+}
+
+.attribute-error__text-error{
+    position: absolute;
+    background-color: black;
+    color: white;
+    text-wrap-mode: nowrap;
+    padding-inline: 5px;
+    padding-block: 3px;
+    border-radius: 5px;
+    top: -20px;
+    left: -15px;
+    font-family: 'SB Sans Display';
+    font-size: 10px;
+    display: none;
+}
+
+.attribute-error__icon{
+    transform: scale(0.9);
+    cursor: help;
+}
+
+.attribute-error:hover .attribute-error__text-error {
+    display: flex;
+}

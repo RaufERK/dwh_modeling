@@ -1,0 +1,159 @@
+@import "../../shared/style/unification.scss";
+
+.explorer-switcher {
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.explorer-switcher__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background-color: $block-color;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid $border-color;
+    
+    &:hover {
+        background-color: $hover-color;
+    }
+}
+
+.explorer-switcher__header--sticky {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: $block-color;
+    margin-bottom: 0;
+}
+
+.explorer-switcher__left-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.explorer-switcher__title {
+    font-family: 'SB Sans Display';
+    font-size: 14px;
+    font-weight: 600;
+    color: $text-color;
+    margin: 0;
+    user-select: none;
+}
+
+// .explorer-switcher__icon{
+//     width: 24px;
+// }
+
+.explorer-switcher__chevron {
+    transition: transform 0.2s ease;
+    transform: rotate(-90deg);
+    
+    &--open {
+        transform: rotate(0deg);
+    }
+}
+
+.explorer-switcher__content {
+    margin-top: 4px;
+}
+
+.explorer-switcher__empty-list{
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    color: $text-hint-color;
+    font-family: 'SB Sans Display';
+}
+
+.explorer-switcher__item {
+    margin-bottom: 4px;
+}
+
+// .explorer-switcher__item-separator {
+//     height: 1px;
+//     background-color: $gray-color-light-2;
+//     margin: 4px 0;
+// }
+
+.explorer-switcher__item-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: grab;
+    transition: background-color 0.2s ease;
+    
+    &:hover {
+        background-color: $hover-color;
+    }
+    
+    &:active {
+        cursor: grabbing;
+    }
+}
+
+.explorer-switcher__item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.explorer-switcher__item-name {
+    font-family: 'SB Sans Display';
+    font-size: 13px;
+    font-weight: 500;
+    color: $black-color-light;
+    margin: 0 0 2px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.explorer-switcher__item-description {
+    font-family: 'SB Sans Display';
+    font-size: 11px;
+    color: $semi-font-color-light;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.explorer-switcher__highlited {
+    background-color: $primary-main-color-light;
+    font-family: 'SB Sans Display';
+    padding: 1px 2px;
+    border-radius: 2px;
+    font-weight: 600;
+    color: white;
+    border-radius: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

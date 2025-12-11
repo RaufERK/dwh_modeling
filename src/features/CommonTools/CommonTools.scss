@@ -1,0 +1,41 @@
+@import '../../shared/style/unification.scss';
+
+.common-tools__main{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.common-tools__title{
+    font-family: 'SB Sans Display';
+    font-size: 16px;
+    color: $text-color;
+}
+
+.common-tools__icon{
+    cursor: pointer;
+}
+
+.common-tools__menu{
+    position: absolute;
+    top: 70px;
+    background-color: $block-color;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.common-tools__menu-item{
+    padding: 10px;
+    user-select: none;
+    cursor: pointer;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    color: $text-color;
+}
+
+.common-tools__menu-item:hover{
+    background-color: $hover-color;
+}
+

@@ -1,0 +1,18 @@
+@import "../../shared/style/unification.scss";
+
+.searchbar{
+    background-color: $block-color;
+    border-radius: 8px;
+    flex-grow: 1;
+    display: flex;
+    max-width: 40%;
+    flex-direction: row;
+    padding-inline: 15px;
+    gap: 28px;
+    height: 40px;
+    align-items: center;
+
+    -webkit-box-shadow: 1px 4px 31px rgba(122, 122, 122, 0.24);
+    -moz-box-shadow: 1px 4px 31px rgba(122, 122, 122, 0.24);
+    box-shadow: 1px 4px 31px rgba(122, 122, 122, 0.24);
+}

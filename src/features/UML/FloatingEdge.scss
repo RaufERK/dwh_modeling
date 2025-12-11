@@ -1,0 +1,76 @@
+@import "../../shared/style/unification.scss";
+
+.floating-edge__marker{
+    z-index: 5000;
+}
+
+.react-flow__test{
+    height: 8.3;
+    width: 13.3;
+}
+
+.floating-edge__select-window{
+    background-color: $block-color;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    position: fixed;
+    z-index: 2000;
+    overflow: hidden;
+}
+
+.react-flow__edge-floating{
+    position: relative;
+    z-index: 90;
+
+}
+
+.floating-edge__text{
+    color: $text-color;
+    font-size: 12px;
+    position: relative;
+    font-family: 'SB Sans Display';
+    transform: translateY(-20%);
+}
+
+.floating-edge__icon{
+    position: relative;
+    scale: (0.5);
+}
+
+.floating-edge__list-item{
+    display: flex;
+    flex-direction: row;
+    z-index: 20000;
+    align-items: center;
+    padding-right: 8px;
+    cursor: pointer;
+}
+
+.floating-edge__list-item:hover{
+    background-color: $hover-color;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

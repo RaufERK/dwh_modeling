@@ -1,0 +1,96 @@
+@import "../../../../shared/style/unification.scss";
+
+.operation-attribute{
+    border-radius: 6px;
+    height: 32px;
+    width: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: $form-field-color;
+    align-items: center;
+    padding-inline: 10px;
+    position: relative;
+}
+
+.operation-attribute__name{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;
+}
+
+.operation-attribute__separator{
+    width: 1px;
+    height: 100%;
+    background-color: $border-color;
+    margin-inline: 7px;
+}
+
+.operation-attribute__block{
+    height: 100%;
+    width: max-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.operation-attribute__current-func{
+    font-size: 12px;
+    height: 100%;
+    width: auto;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;
+    cursor: pointer;
+}
+
+.operation-attribute__current-func{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;   
+}
+
+.operation-attribute__func-list{
+    background-color: $black-color-light;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 37px;
+    right: 0;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.operation-attribute__func{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    user-select: none;
+    height: min-content;
+    color: white; 
+    cursor: pointer;
+    padding: 5px;
+}
+
+.operation-attribute__func:hover{
+    background-color: $primary-main-color-light;
+    color: white;
+}
+
+.operation-attribute__arrow{
+    cursor: pointer;
+}
+
+.operation-attribute__icon{
+    cursor: pointer;
+}
+
+.operation-attribute__icon-rotate{
+    cursor: pointer;
+    transform: rotate(180deg);
+}

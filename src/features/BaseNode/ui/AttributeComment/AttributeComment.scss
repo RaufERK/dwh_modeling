@@ -1,0 +1,26 @@
+.attribute-comment{
+    position: relative;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.attribute-comment__comment{
+    position: absolute;
+    top: -8px;
+    right: -450px;
+    width: 400px;
+
+}
+
+.attribute-comment__indicator{
+    display: flex;
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background-color: red;
+    right: -2px;
+    top: -2px;
+    border-radius: 10px;
+}

@@ -1,0 +1,222 @@
+@import '../../../../shared/style/unification.scss';
+
+.base-node{
+    background-color: $block-color;
+    border-radius: 8px;
+    width: 413px;
+    z-index: 100;
+}
+
+.base-node--hidden{
+    background-color: $block-color;
+    overflow: hidden;
+}
+
+.base-node__type-icon{
+    overflow: visible;
+}
+
+.base-node__header{
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(110deg, #8183A8, #4A4A4A);
+    border-radius: 8px 8px 0px 0px;
+    padding-block: 12px;
+    padding-inline: 7px;
+}
+
+.base-node__header-icon{
+    cursor: pointer;
+}
+
+.base-node__hidden-btn{
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.base-node__hidden-btn--hidden{
+    transform: rotate(180deg);
+    transition: 0.5s;
+}
+
+.base-node__header--gray{
+    background: linear-gradient(110deg, #8183A8, #4A4A4A);
+}
+
+.base-node__header--green{
+    background: linear-gradient(110deg, #2EAC8E, #1CAF8C);
+}
+
+.base-node__header--gold{
+    background: linear-gradient(110deg, #FF9900, #E08700);
+}
+
+.base-node__header-top-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.base-node__header-top-content{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.base-node__title{
+    color: $light-font-color-light;
+    font-size: 16px;
+    font-family: 'SB Sans Semibold';
+}
+
+.base-node__metod{
+    color: rgb($light-font-color-light, 0.5);
+    font-size: 11px;
+    margin-top: 13px;
+    font-family: 'SB Sans Display';
+}
+
+.base-node__description{
+    color: $light-font-color-light;
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    margin-top: 13px;
+}
+
+.base-node__tags{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    max-width: 413px;
+    margin-top: 12px;
+}
+
+.base-node__tag{
+    color: $light-font-color-light;
+    font-size: 11px;
+    font-family: 'SB Sans Display';
+    background-color: rgb($light-font-color-light, 0.5);
+    border-radius: 27px;
+    border: 2px solid rgb($light-font-color-light, 0.5);
+    padding-block: 4px;
+    padding-inline: 9px;
+}
+
+
+.base-node__body{
+    display: flex;
+    flex-direction: column;
+    padding-inline: 5px;
+}
+
+.base-node__body--hidden{
+    position: absolute;
+    top: 0;
+    right: 8px;
+    left: 8px;
+}
+
+.base-node__attr-wrap-hidden{
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    z-index: -1;
+}
+
+.base-node__attr--hidden{
+    // width: 100%;
+    position: absolute;
+    right: 0px;
+    left: 0px;
+    top: 0px;
+    width: max-content;
+}
+
+.base-node__attr{
+    display: flex;
+    flex-direction: row;
+    margin-block: 3px;
+    justify-content: space-between;
+}
+
+.base-node__attr-left{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: left;
+}
+
+.base-node__attr-right{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+
+.base-node__chat-icon{
+    cursor: pointer;
+}
+
+.base-node__type{
+    background-color: $hover-color;
+    line-height: 32px;
+    height: 32px;
+    text-align: center;
+    padding-inline: 15px;
+    color: $text-color;
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    border-radius: 8px;
+}
+
+.base-node__name{
+    color: $text-color;
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    line-height: 32px;
+    height: 32px;
+    text-align: center;
+}
+
+.base-node__separator{
+    min-height: 1px;
+    background-color: $border-color;
+}
+
+
+.base-node__add-attr-button-wrap{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    min-height: 34px;
+    z-index: 1000;
+}
+
+.base-node__add-attr-button-wrap:hover .base-node__add-attr-button{
+    display: flex;
+}
+
+.base-node__add-attr-button{
+    display: flex;
+    // margin: 12px;
+    cursor: pointer;
+    opacity: 0.4;
+    display: none;
+    align-self: center;
+}
+
+.base-node__add-attr-button:hover{
+    opacity: 1;
+}
+
+.base-node-wrapper__handle-content{
+    position: inherit;
+}
+
+
+
+
+
+
+

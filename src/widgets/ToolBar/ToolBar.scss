@@ -1,0 +1,49 @@
+@import "../../shared/style/unification.scss";
+
+.toolbar{
+    background-color: $block-color;
+    border-bottom: 1px solid $border-color;
+    position: absolute;
+    top: 27px;
+    left: 0;
+    right: 0;
+    height: 50px;
+    z-index: 1000;
+    padding-inline: 19px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toolbar__container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.toolbar__button-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.toolbar__ai-chat{
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+

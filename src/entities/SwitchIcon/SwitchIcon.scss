@@ -1,0 +1,45 @@
+// SwitchIcon.scss
+@import "../../shared/style/unification.scss";
+
+.switch-icon {
+  display: inline-flex;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+  background-color: $block-color;
+  overflow: hidden;
+
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    width: 26px;
+    height: 26px;
+    transition: all 0.2s ease-in-out;
+
+    // &:hover {
+    //   background-color: var(--triplex-next-ColorNeutral-50-1-1-1);
+    //   color: #495057;
+    // }
+
+    // &:focus {
+    //   outline: none;
+    //   box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+    // }
+
+    &--active {
+      background-color: $border-color;
+
+      .switch-icon__icon {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__icon {
+    transition: opacity 0.2s ease-in-out;
+    opacity: 0.7;
+  }
+}

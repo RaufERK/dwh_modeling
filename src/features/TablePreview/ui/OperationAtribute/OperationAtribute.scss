@@ -1,0 +1,158 @@
+@import "../../../../shared/style/unification.scss";
+
+.operation-attribute{
+    border-radius: 6px;
+    height: 32px;
+    width: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: red;
+    align-items: center;
+    padding-inline: 10px;
+    position: relative;
+}
+
+.operation-attribute__name{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;
+}
+
+.operation-attribute__separator{
+    width: 1px;
+    height: 100%;
+    background-color: $border-color;
+    margin-inline: 7px;
+}
+
+.operation-attribute__block{
+    height: 100%;
+    width: max-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.operation-attribute__current-func{
+    font-size: 12px;
+    height: 100%;
+    width: auto;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;
+    cursor: pointer;
+}
+
+.operation-attribute__current-func{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    height: min-content;   
+}
+
+.operation-attribute__func-list{
+    background-color: $form-field-color;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 37px;
+    right: 0;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.operation-attribute__func{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    user-select: none;
+    height: min-content;
+    color: white; 
+    cursor: pointer;
+    padding: 5px;
+}
+
+.operation-attribute__func:hover{
+    background-color: $primary-main-color-light;
+    color: white;
+}
+
+.operation-attribute__arrow{
+    cursor: pointer;
+}
+
+.operation-attribute__calculation-icon{
+    opacity: 0;
+    cursor: pointer;
+}
+
+.operation-attribute:hover .operation-attribute__calculation-icon{
+    opacity: 1;
+}
+
+.operation-attribute__calculation-block{
+    position: relative;
+}
+
+.operation-attribute__calculate-window{
+    background-color: $black-color-light;
+    padding-inline: 10px;
+    padding-block: 13px;
+    border-radius: 8px;
+    width: 240px;
+    position: absolute;
+    z-index: 2000;
+    top: 25px;
+    right: 0px;
+}
+
+.operation-attribute__calculate-title{
+    display: block;
+    background-color: $black-color-light;
+    font-family: 'SB Sans Display';
+    font-size: 13px;
+    color: $light-font-color-light;
+    padding-bottom: 5px;
+}
+
+.operation-attribute__calculate-button{
+    font-family: 'SB Sans Display';
+    font-size: 13px;
+    background-color: rgb($block-color, 0.2);
+    border-radius: 8px;
+    color: $light-font-color-light;
+    height: 30px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.operation-attribute__calculate-text{
+    height: 300px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

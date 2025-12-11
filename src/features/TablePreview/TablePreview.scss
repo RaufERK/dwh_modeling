@@ -1,0 +1,157 @@
+@import "../../shared/style/unification.scss";
+
+.table-preview{
+    height: 100%;
+    // width: 100%;
+    position: absolute;
+    right: 0;
+    z-index: 100;
+}
+
+.table-preview__main{
+    position: absolute;
+    // width: 100%;
+    bottom: 0;
+    right: 0;
+    z-index: 100;
+    // height: 40vh; // теперь задается через style инлайново
+    min-height: 20vh; // минимальная высота
+    max-height: 90vh; // максимальная высота
+}
+
+.table-preview__segmented-control{
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.table-preview__drug-line{
+    width: 100%;
+    height: 5px;
+    position: absolute;
+    top: -2px; // позиционируем над контейнером для удобного захвата
+    cursor: row-resize;
+    z-index: 101; // чтобы была поверх других элементов
+    
+    &:hover {
+        background: rgba(0, 0, 0, 0.1);
+    }
+}
+
+.table-preview__header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(110deg, #8183A8, #4A4A4A);
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    padding-inline: 15px;
+    padding-block: 8px;
+    height: 50px; // фиксированная высота header
+    box-sizing: border-box;
+}
+
+.table-preview__header--gray{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(110deg, #8183A8, #4A4A4A);
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    padding-inline: 15px;
+    padding-block: 8px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.table-preview__header--green{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(110deg, #2EAC8E, #1CAF8C);
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    padding-inline: 15px;
+    padding-block: 8px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.table-preview__header--gold{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(110deg, #FF9900, #E08700);
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    padding-inline: 15px;
+    padding-block: 8px;
+    height: 50px;
+    box-sizing: border-box;
+}
+
+.table-preview__header-content{
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    align-items: center;
+}
+
+.table-preview__header-title{
+    color: #fff;
+    font-family: 'SB Sans Display';
+    font-size: 16px;
+    user-select: none;
+}
+
+.table-preview__nav-button{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    padding-inline: 12px;
+    padding-block: 8px;
+    background-color: rgb($block-color, 0.2);
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+    color: rgb($block-color, 0.5);
+    
+    &:hover {
+        background-color: rgb($block-color, 0.3);
+    }
+}
+
+.table-preview__nav-button--active{
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    padding-inline: 12px;
+    padding-block: 8px;
+    background-color: $block-color;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+    color: $text-color;
+}
+
+.table-preview__cross-button{
+    margin-left: 9px;
+    cursor: pointer;
+    
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.table-preview__content{
+    background: $block-color;
+    height: calc(100% - 50px); // вычитаем высоту header
+    position: relative;
+    overflow: auto; // добавляем скролл для контента
+}
+
+
+
+
+
+
+
+
+

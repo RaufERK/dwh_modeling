@@ -1,0 +1,119 @@
+@import "../../shared/style/unification.scss";
+
+.new-table-window{
+    display: flex;
+    align-items: center;
+}
+
+.new-table-window__window{
+    background-color: $block-color;
+    width: 337px;
+    border-radius: 8px;
+    position: absolute;
+    top: 63px;
+    left: 15px;
+    padding-inline: 8px;
+    padding-block: 8px;
+    border: 1px solid $border-color;
+}
+
+.new-table-window__tool-icon{
+    cursor: pointer;
+}
+
+.new-table-window__header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.new-table-window__header-left-content{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.new-table-window__title{
+    font-size: 20px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+}
+
+.new-table-window__input-description{
+    font-family: 'SB Sans Display';
+}
+
+.new-table-window__close-button{
+    cursor: pointer;
+}
+
+.new-table-window__add-stream-button{
+    margin-top: 10px;
+    user-select: none;
+}
+
+.new-table-window__add-stream-button--disabled{
+    background-color: $gray-color-light-2;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 16px;
+    font-family: 'SB Sans Display';
+    padding-block: 13px;
+    color: $light-font-color-light;
+    cursor: pointer;
+    user-select: none;
+}
+
+.new-table-window__title-input{
+    font-size: 12px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    margin-top: 20px;
+    margin-bottom: 4px;
+    user-select: none;
+}
+
+
+
+.new-table-window__tags-selected{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.new-table-window__tag{
+    background-color: $form-field-color;
+    border-radius: 18px;
+    padding-inline: 7px;
+    padding-block: 3px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    font-size: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+    user-select: none;
+}
+
+.new-table-window__tags-input{
+    all: unset;
+    border: 0px;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    user-select: none;
+}
+
+
+
+
+
+
+
+
+
+

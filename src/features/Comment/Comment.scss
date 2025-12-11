@@ -1,0 +1,80 @@
+@import '../../shared/style/unification.scss';
+
+.comment{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: left;
+    min-width: 200px;
+    align-items: flex-start;
+    z-index: 1000;
+}
+
+.comment__text{
+    display: block;
+    background-color: $block-color;
+    border: 1px solid $border-color;
+    font-family: 'SB Sans Display';
+    font-size: 13px;
+    color: $text-color;
+    padding-inline: 10px;
+    padding-block: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    max-width: 200px;
+    // width: m-content;
+    // text-wrap: wrap;
+    word-wrap: break-word;
+}
+
+.comment__edit{
+    background-color: $block-color;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    padding-inline: 10px;
+    padding-block: 13px;
+}
+
+.comment__edit-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.comment__title{
+    font-family: 'SB Sans Display';
+    font-size: 16px;
+    color: $text-color;
+}
+
+.comment__cross-icon{
+    cursor: pointer;
+}
+
+.comment__edit-body{
+    background-color: rgb($block-color, 0.2);
+    border-radius: 8px;
+    padding-block: 9px;
+    margin-top: 10px;
+    min-width: 300px;
+}
+
+.comment__hint{
+    color: $text-color;
+    font-family: 'SB Sans Display';
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.comment__save-button{
+    font-family: 'SB Sans Display';
+    background-color: rgb($block-color, 0.2);
+    border-radius: 8px;
+    color: $text-color;
+    height: 30px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}

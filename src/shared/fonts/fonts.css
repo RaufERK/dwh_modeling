@@ -1,0 +1,131 @@
+  
+  @font-face {
+    font-family: 'SB Sans Display';
+    font-style: normal;
+    /* Браузер сначала попробует найти шрифт локально */
+    src: url("./SBSansDisplay/SBSansDisplay-Regular.ttf") format('truetype'),
+      /* Если браузер не поддерживает woff2, загрузит woff */
+      url("./SBSansDisplay/SBSansDisplay-Regular.otf");
+  }
+
+  @font-face {
+    font-family: 'SB Sans Semibold';
+    font-style: normal;
+    /* Браузер сначала попробует найти шрифт локально */
+    src: url("./SBSansDisplaySemibold/SBSansDisplay-SemiBold.ttf") format('truetype'),
+      /* Если браузер не поддерживает woff2, загрузит woff */
+      url("./SBSansDisplaySemibold/SBSansDisplay-SemiBold.otf");
+  }
+  
+  @font-face {
+    font-family: 'SB Sans Display Bold';
+    font-style: normal;
+    /* Браузер сначала попробует найти шрифт локально */
+    src: url("./SBSansDisplay/TTF/SBSansDisplay-Bold.ttf") format('truetype'),
+      /* Если браузер не поддерживает woff2, загрузит woff */
+      url("./SBSansDisplay/OTF/SBSansDisplay-Bold.otf");
+  }
+  
+  @font-face {
+    font-family: 'SB Sans Interface';
+    font-style: normal;
+    /* Браузер сначала попробует найти шрифт локально */
+    src: url("./SBSans_Interface/OT-TTF/SBSansUI-Regular.ttf") format('truetype'),
+      /* Если браузер не поддерживает woff2, загрузит woff */
+      url("./SBSans_Interface/OTF/SBSansUI-Regular.otf");
+  }
+  
+  @font-face {
+    font-family: 'SB Sans Text';
+    font-style: normal;
+    src: /* Если браузер не поддерживает woff2, загрузит woff */
+    url("./SBSans_Text/OT-CFF/SBSansText-Regular.otf"),
+    /* Браузер сначала попробует найти шрифт локально */
+    url("./SBSans_Text/OT-TTF/SBSansText-Regular.ttf"); 
+  }
+  
+  @font-face {
+    font-family: 'SB Sans Text Bold';
+    font-style: normal;
+    src: /* Если браузер не поддерживает woff2, загрузит woff */
+    url("./SBSans_Text/OT-CFF/SBSansText-Bold.otf"),
+    /* Браузер сначала попробует найти шрифт локально */
+    url("./SBSans_Text/OT-TTF/SBSansText-Bold.ttf");
+  }
+
+
+  body {
+    font-family: 'SBSansUI', sans-serif;
+}
+
+@font-face {
+    font-family: 'SBSansUI';
+    src:
+        url('./SBSansUI/SBSansUI-Light.woff2') format('woff2'),
+        url('./SBSansUI/SBSansUI-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansUI';
+    src:
+        url('./SBSansUI/SBSansUI-Regular.woff2') format('woff2'),
+        url('./SBSansUI/SBSansUI-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansUI';
+    src:
+        url('./SBSansUI/SBSansUI-Semibold.woff2') format('woff2'),
+        url('./SBSansUI/SBSansUI-Semibold.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+}
+
+
+
+
+@font-face {
+    font-family: 'SBSansDisplay';
+    src: url('../../../node_modules/@sberbusiness/triplex-next/assets/fonts/SBSansDisplay-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansDisplayMedium';
+    src: url('../../../node_modules/@sberbusiness/triplex-next/assets/fonts/SBSansDisplay-Medium.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansDisplaySemibold';
+    src: url('../../../node_modules/@sberbusiness/triplex-next/assets/fonts/SBSansDisplay-SemiBold.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansDisplayBold';
+    src: url('../../../node_modules/@sberbusiness/triplex-next/assets/fonts/SBSansDisplay-Bold.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansText';
+    src: url('../../../node_modules/@sberbusiness/triplex-next/assets/fonts/SBSansText-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SBSansTextSemibold';
+    src: url('../../../node_modules/@sberbusiness/triplex-next/assets/fonts/SBSansText-Semibold.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}

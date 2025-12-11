@@ -1,0 +1,90 @@
+@import "../../shared/style/unification.scss";
+
+.input-text__title{
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    font-size: 12px;
+    user-select: none;
+    margin-bottom: 4px;
+}
+
+.input-text__input{
+    all: unset;
+    border: 1px solid rgb($black-color-light, 0.04);
+    background-color: $gray-color-light-3;
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    box-sizing: border-box;
+    padding-inline: 9px;
+    user-select: none;
+}
+
+.input-text__input::-webkit-input-placeholder {
+    color: rgb($black-color-light, 0.2);
+}
+.input-text__input::-moz-placeholder {
+   color:    rgb($black-color-light, 0.2);
+   opacity:  1;
+}
+.input-text__input::-moz-placeholder {
+   color:    rgb($black-color-light, 0.2);
+   opacity:  1;
+}
+.input-text__input:-ms-input-placeholder {
+   color:    rgb($black-color-light, 0.2);
+}
+.input-text__input::-ms-input-placeholder {
+   color:    rgb($black-color-light, 0.2);
+}
+.input-text__input::placeholder {
+   color: rgb($black-color-light, 0.2);
+}
+
+.input-text__input-container{
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.input-text__red{
+    background-color: $error-color-light;
+    height: 2px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+}
+
+.input-text__error-container{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-top: 5px;
+    align-items: center;
+}
+
+.input-text__error-text{
+    font-family: 'SB Sans Display';
+    color: $error-color-light;
+    font-size: 12px;
+    user-select: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

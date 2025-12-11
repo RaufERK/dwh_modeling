@@ -1,0 +1,78 @@
+@import "../../shared/style/unification.scss";
+
+.data-field__background{
+    background-color: $background-canvas-color;
+}
+
+.data-field__loading-area{
+    background-color: $background-canvas-color;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 890;
+}
+
+.react-flow__handle{
+    background-color: $svg-color;
+}
+
+.data-field__loading-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.data-field__loading{
+    height: 10px;
+    width: 100%;
+    background-color: $form-field-color;
+    border-radius: 10px;
+}
+
+.data-field__progress{
+    height: 10px;
+    width: 0%;
+    background-color: $brand-color;
+    border-radius: 10px;
+}
+
+.data-field__progress--in-process{
+    height: 10px;
+    width: 100%;
+    background-color: $brand-color;
+    border-radius: 10px;
+    transition: 0.5s cubic-bezier(0.6, 0.3, 0, 1.0);
+}
+
+.data-field__reactflow-wrapper{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+
+.react-flow__attribution{
+    opacity: 0;
+}
+
+
+.react-flow__minimap-mask{
+    fill: var(--triplex-next-Skeleton-BackgroundColor_Dark_End-1-5-0);
+    stroke-width:red;
+}
+
+
+.react-flow__minimap-node{
+    fill: $background-color;
+}
+
+.react-flow__minimap {
+  background-color: $block-color;
+}
+
+

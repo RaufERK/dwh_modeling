@@ -1,0 +1,63 @@
+@import '../../shared/style/unification.scss';
+
+.project-list-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 100%;
+  gap: 10px;
+  padding: 10px;
+  align-items: center;
+  cursor: pointer;
+  
+  &:hover {
+    background-color: $hover-color;
+  }
+}
+
+.project-list-item__divider {
+  grid-column: 1 / -1; /* Растянуть на все колонки */
+  height: 1px;
+  width: 100%;
+  background-color: $border-color;
+}
+
+.project-list-item__text-info{
+  font-size: 14px;
+  color: $text-color;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

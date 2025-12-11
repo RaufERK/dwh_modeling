@@ -1,0 +1,102 @@
+@import "../../shared/style/unification.scss";
+
+.add-project-popup__input-name{
+    margin-top: 10px;
+}
+
+.add-project-popup{
+    background-color: rgb(0, 0, 0, 0.5);
+    z-index: 1000;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-project-popup__block{
+    width: 416px;
+    border-radius: 16px;
+    background-color: $block-color;
+    padding: 32px;
+    position: relative;
+}
+
+.add-project-popup__header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+    margin-bottom: 30px;
+}
+
+.add-project-popup__cancel-icon{
+    cursor: pointer;
+    align-self: center;
+}
+
+.add-project-popup__title{
+    font-family: 'SBSansDisplaySemibold';
+    font-size: 24px;
+    color: $text-color;
+    user-select: none;
+}
+
+.add-project-popup__input{
+    all: unset;
+    border: 1px solid rgb($black-color-light, 0.04);
+    background-color: $gray-color-light-3;
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    font-size: 14px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    box-sizing: border-box;
+    padding-inline: 9px;
+
+    margin-top: 5px;
+}
+
+.add-project-popup__bottom-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    margin-top: 30px;
+}
+
+.add-project-popup__cancel-btn{
+    border-radius: 8px;
+    background-color: $gray-color-light-3;
+    padding-block: 16px;
+    padding-inline: 32px;
+    font-size: 16px;
+    font-family: 'SB Sans Display';
+    color: $text-color;
+    user-select: none;
+    cursor: pointer;
+}
+
+.add-project-popup__save-btn{
+    border-radius: 8px;
+    background-color: $primary-main-color-light;
+    padding-block: 16px;
+    padding-inline: 32px;
+    font-size: 16px;
+    font-family: 'SB Sans Display';
+    color: $light-font-color-light;
+    user-select: none;
+    cursor: pointer;
+}
+
+.add-project-popup__cross-icon{
+    position: absolute;
+    top: 5px;
+    right: -25px;
+    cursor: pointer;
+}
