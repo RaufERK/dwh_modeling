@@ -9,6 +9,9 @@ module.exports = {
     path: path.resolve(__dirname, 'dist'),
     publicPath: '/',
   },
+  cache: {
+    type: 'filesystem',
+  },
   devServer: {
     static: {
       directory: path.join(__dirname, 'dist'),
@@ -32,6 +35,7 @@ module.exports = {
         use: {
           loader: 'babel-loader',
           options: {
+            cacheDirectory: true,
             presets: [
               '@babel/preset-env',
               ['@babel/preset-react', { runtime: 'automatic' }],
@@ -93,6 +97,10 @@ module.exports = {
       widgets: path.resolve(__dirname, 'src/widgets'),
       react: path.resolve(__dirname, 'node_modules/react'),
       'react-dom': path.resolve(__dirname, 'node_modules/react-dom'),
+      'styled-components': path.resolve(
+        __dirname,
+        'node_modules/styled-components'
+      ),
     },
     extensions: ['.js', '.jsx', '.ts', '.tsx', '.json', '.scss', '.css'],
     fullySpecified: false,

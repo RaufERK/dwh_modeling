@@ -5,7 +5,7 @@
   "main": "main.js",
   "scripts": {
     "build-prod": "webpack --mode=production",
-    "clean": "rd /s /q dist",
+    "clean": "node -e \"import('fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\"",
     "start": "webpack serve --open --mode=development",
     "build": "webpack"
   },
